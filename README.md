@@ -12,7 +12,7 @@
 [![Agent Skill](https://img.shields.io/badge/Agent_Skill-SKILL.md_Ready-E63946?style=for-the-badge)](./SKILL.md)
 [![Modules](https://img.shields.io/badge/Modules-10_Stamps_·_8_Regions-F4B942?style=for-the-badge&labelColor=1D2D44)](./references/)
 [![Updated](https://img.shields.io/badge/Data_Window-2024--2026-2A9D8F?style=for-the-badge)](./SKILL.md)
-[![License: MIT](https://img.shields.io/badge/License-MIT-1D2D44?style=for-the-badge)](./LICENSE)
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-1D2D44?style=for-the-badge)](./LICENSE)
 
 [拆开信封](#-信封里装了什么10-枚航空邮票) · [航线导航](#-全链路起飞导航图) · [避坑红线](#-起飞前安检8-条南邮必看红线) · [装进 AI Agent](#-把航空信装进你的-ai-agent) · [投递明信片](#-向航空信箱投递新明信片)
 
@@ -91,7 +91,7 @@ flowchart LR
 
 1. **算术均分证明已停开（2025 秋起，校友多次实地确认）**：教务处仅出加权绩点版，不再为自拟算术均分盖章（刷全校任选课拉算术均分意义大减，但任选课仍计入 WES）。
 2. **保研执行「首考制」且与出国不可兼得**：`校发〔2025〕7号` 已全校统一按**首考绩点**算推免智育排名，且常规通道硬卡**本校六级 425+**；按《本科学生办理成绩单的暂行规定》，保研学生原则上在研究生毕业前不允许办理出国成绩单——**决定出国必须在签字前书面放弃保研**。
-3. **美加签证风险（分清官方与个案）**：10043 没有官方高校名单，南邮目前不在美国实体清单上；但有美校因自身筛查政策对南邮 PhD 录取者不给 funding 的个案，美签 Check、加签安调也常见——**录取后问清 funding 政策、预留签证时间；DS-160 按 I-20 专业名填写并如实回答所有问题**。
+3. **美加签证风险（分清官方与个案）**：10043 没有官方高校名单，南邮目前不在美国实体清单上；但有美校因自身筛查政策对南邮 PhD 录取者不给 funding 的个案，美签 Check、加签安调也常见——**录取后问清 funding 政策、预留签证时间；DS-160 专业名称务必与 I-20 逐字一致**，切勿自行脑补敏感词。
 4. **NTU EEE 志愿顺位坑（校友经验）**：第一志愿出结果前后续志愿常不推进且默拒常见——**第一志愿放最想去且把握较大的项目，别把最卷的项目放第一**。
 5. **不建议买付费科研、发水 EI**：3 万左右付费科研对申请提升很有限；付费即录的低质量会议论文对申博可能是负面信号，别指望它加分。
 6. **三大高频低级翻车点**：线上成绩单未发邮件点“更新支付状态→重发”绝不截预览图；毕业前开齐在校证明；**严禁私人换汇/C2C/U 卡交学费**（极易涉案冻卡）。
@@ -158,6 +158,8 @@ git clone https://github.com/sengo0723/njupt-flying-guide.git ~/.claude/skills/n
 
 **愿每一封从南邮寄出的航空信，都能准点抵达理想的彼岸。✉️✈️**
 
-Released under the [MIT License](./LICENSE) · Made for every NJUPTer 🍊
+Released under [CC BY-NC-SA 4.0](./LICENSE)（署名 · 非商业性使用 · 相同方式共享）· Made for every NJUPTer 🍊
+
+<sub>本项目为公开社区讨论与公开资料的信息汇总整理，所涉评价、经验与观点均来自不同来源的个人分享，不代表维护者本人的观点或立场，亦不构成对任何机构、企业或个人的事实认定、推荐或指控。内容仅供参考，不构成任何留学、升学、法律或职业建议，维护者不对因使用本项目信息产生的任何后果承担责任。如认为内容有误或侵犯权益，请通过 Issue 联系更正或删除。</sub>
 
 </div>

@@ -14,7 +14,7 @@
 [![Updated](https://img.shields.io/badge/Data_Window-2024--2026-2A9D8F?style=for-the-badge)](./SKILL.md)
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-1D2D44?style=for-the-badge)](./LICENSE)
 
-[目录十卷](#-大典目录10-卷专题) · [路线导航](#-全链路导航图) · [必看红线](#-开卷必读8-条南邮红线) · [装进 AI Agent](#-把大典装进你的-ai-agent) · [参与续修](#-参与续修contributing)
+[目录十卷](#-大典目录10-卷专题) · [路线导航](#-全链路导航图) · [必看红线](#-开卷必读8-条南邮红线) · [装进 AI Agent](#-把大典装进你的-ai-agent) · [致谢与初衷](#-致谢与初衷) · [参与续修](#-参与续修contributing)
 
 </div>
 
@@ -32,9 +32,21 @@
 
 这里没有空泛的焦虑鸡汤，只有**贴合南邮校情的实操经验**——既能当 Markdown 手册直接翻阅，也能一键装载为 **AI Agent Skill**（兼容 **Antigravity / Codex / Claude Code / Cursor**），按需调用，不塞爆上下文。
 
+> 🙌 **这部大典还远不完美。** 我始终保持开放的态度：如果你发现哪里写错了、过时了、说得太绝对，或者某个话题还没覆盖到，非常欢迎直接 [提 Issue](https://github.com/sengo0723/njupt-encyclopedia/issues) 或 [提 PR](https://github.com/sengo0723/njupt-encyclopedia/pulls)，哪怕只是一句“这里不对”也很有帮助。
+
 <div align="center">
   <img src="./assets/launchpad-desk.jpg" alt="NJUPT Encyclopedia — study abroad, baoyan, and tech career desk" width="88%" />
 </div>
+
+## 🙏 致谢与初衷
+
+这部大典里的每一条经验，都来自南邮同学们的无私分享。我做的只是收集、整理和汇总——**真正的作者，是每一位愿意把自己踩过的坑、走过的路讲出来的南邮人。**
+
+很多学长学姐在申请季、保研季、秋招季最忙最焦虑的时候，仍然抽出时间回答学弟学妹的问题，把录取结果、面试真题、薪资行情、避坑教训一条条写下来。没有这些分享，就不会有这个项目。在这里，向每一位分享过经验的南邮人**郑重道一声谢谢**。
+
+做这个项目的初衷很简单：如今就业行情遇冷，升学和求职的选择越来越难，信息却散落在一个个群聊和帖子里，很容易被淹没。优秀的学长学姐其实已经分享过很多宝贵的经验，我希望把它们汇集到一起，让后来的学弟学妹**少踩一些坑、少一些迷茫**，在做关键决定时能多一份参考。
+
+我个人的整理难免有疏漏和不足，所以更希望它是一部**大家一起续写的大典**，也期待未来的你在走过这段路之后，把自己的经验留给下一届。
 
 ---
 
@@ -145,11 +157,12 @@ git clone https://github.com/sengo0723/njupt-encyclopedia.git ~/.claude/skills/n
 
 ## 💌 参与续修（Contributing）
 
-大典的生命力来自一届又一届校友的接力续修。非常欢迎通过 **Pull Request** 或 **Issue** 补充或纠正内容：
+大典的生命力来自一届又一届校友的接力续修。我对 skill 和知识库中的不足始终保持开放的态度——**纠错、补充、质疑、改进建议都非常欢迎**，不必担心意见是否“够格”。你可以通过 [**Issue**](https://github.com/sengo0723/njupt-encyclopedia/issues) 提出问题或建议，也可以直接提交 [**Pull Request**](https://github.com/sengo0723/njupt-encyclopedia/pulls) 修改内容：
 
 - **✈️ 投递匿名 DP**：请注明 `申请季（如 27fall / 28fall）· 专业大类 · 均分/GPA · 语言标化 · 核心软背景 · 录取/拒信结果`；
 - **🏛️ 更新校内政策**：南邮最新教务证明流程、推免细则微调、重修与学分政策变动；
 - **💼 分享笔面试与求职反馈**：港校/美校笔面试真题、最新秋招实习行情与薪资参考；
+- **🛠️ 纠错与改进**：发现内容错误、过时政策、表述过于绝对，或 skill 调用效果不理想（加载错章节、回答偏差等），都欢迎直接指出；
 - **🚫 投递守则**：请勿包含任何真实姓名、学号、联系方式或未经核实的机构广告。
 
 ---

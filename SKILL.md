@@ -1,9 +1,9 @@
 ---
 name: njupt-encyclopedia
-description: NJUPT Encyclopedia (属于南邮的永乐大典 · 南邮升学与求职知识库) — Nanjing University of Posts and Telecommunications all-in-one handbook for study abroad, baoyan/kaoyan (postgraduate recommendation & entrance exam), major transfer (转专业), campus academics, and career job hunting: GPA/retake/transcript admin workflows, official tuimian & major-transfer rules, anonymized 2023-2027 Fall admission DP benchmarks, regional bar/list evaluations (US, HK, SG, UK, AU, CA, EU, JP), agency pitfalls, visa risk notes, and 2024-2026 multi-industry career/salary insights. Use when advising NJUPT students on major transfer (转专业), overseas graduate applications, NJUPT baoyan/tuimian/kaoyan rules and path decisions, GPA/WES/retake strategies, school selection, agency pitfalls, visa risks, or tech/ICT/operator/overseas job hunting.
+description: NJUPT Encyclopedia (南邮升学与求职知识库) — Nanjing University of Posts and Telecommunications all-in-one handbook for study abroad, baoyan/kaoyan (postgraduate recommendation & entrance exam), major transfer (转专业), campus academics, and career job hunting: GPA/retake/transcript admin workflows, official tuimian & major-transfer rules, anonymized 2023-2027 Fall admission DP benchmarks, regional bar/list evaluations (US, HK, SG, UK, AU, CA, EU, JP), agency pitfalls, visa risk notes, and 2024-2026 multi-industry career/salary insights. Use when advising NJUPT students on major transfer (转专业), overseas graduate applications, NJUPT baoyan/tuimian/kaoyan rules and path decisions, GPA/WES/retake strategies, school selection, agency pitfalls, visa risks, or tech/ICT/operator/overseas job hunting.
 ---
 
-# NJUPT Encyclopedia（属于南邮的永乐大典）
+# NJUPT Encyclopedia（南邮升学与求职知识库）
 
 面向南京邮电大学（NJUPT）本科及硕博同学的开源留学与求职实战知识库（覆盖 2024–2026 年申请与就业动态，持续按年迭代），提供接地气、零套话的校内手续、选校定位、历届匿名 DP 参考与避坑指南。
 

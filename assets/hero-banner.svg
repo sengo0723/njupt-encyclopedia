@@ -1,40 +1,318 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1344 560" width="1344" height="560" role="img" aria-labelledby="t d">
-  <title id="t">NJUPT Encyclopedia · 属于南邮的永乐大典</title>
-  <desc id="d">Banner with the project name and a stack of bound volumes.</desc>
-  <rect width="1344" height="560" fill="#F7F1E3"/>
-  <rect x="24" y="24" width="1296" height="512" fill="none" stroke="#1D2D44" stroke-width="2"/>
-  <rect x="34" y="34" width="1276" height="492" fill="none" stroke="#B23A2B" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 600" width="1440" height="600" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">NJUPT Encyclopedia · 属于南邮的永乐大典</title>
+  <desc id="bannerDesc">Editorial banner for NJUPT Encyclopedia featuring Ming-style classic frame, stacked silk-bound volumes, golden pomelo emblem, and subtle signal constellation.</desc>
 
-  <!-- title block -->
-  <text x="96" y="222" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="700" fill="#1D2D44" letter-spacing="2">NJUPT Encyclopedia</text>
-  <text x="100" y="300" font-family="'Songti SC', 'Noto Serif CJK SC', 'Source Han Serif SC', 'SimSun', serif" font-size="46" fill="#B23A2B" letter-spacing="8">属于南邮的永乐大典</text>
-  <line x1="100" y1="338" x2="640" y2="338" stroke="#1D2D44" stroke-width="2"/>
-  <text x="100" y="384" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="24" fill="#3D4A5C" letter-spacing="3">转专业 · 留学 · 保研考研 · 校内教务 · 求职</text>
+  <defs>
+    <!-- Warm antique parchment gradient -->
+    <radialGradient id="parchmentBg" cx="38%" cy="45%" r="72%">
+      <stop offset="0%" stop-color="#FCF8EE"/>
+      <stop offset="60%" stop-color="#F6EEDD"/>
+      <stop offset="100%" stop-color="#ECE0C6"/>
+    </radialGradient>
 
-  <!-- seal -->
-  <g transform="translate(1040 108)">
-    <rect width="92" height="92" rx="6" fill="#B23A2B"/>
-    <text x="46" y="42" text-anchor="middle" font-family="'Songti SC', 'Noto Serif CJK SC', serif" font-size="30" fill="#F7F1E3">南邮</text>
-    <text x="46" y="78" text-anchor="middle" font-family="'Songti SC', 'Noto Serif CJK SC', serif" font-size="30" fill="#F7F1E3">大典</text>
+    <!-- Soft ambient glow behind volumes -->
+    <radialGradient id="bookHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F4B942" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#005BAC" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#005BAC" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Golden pomelo gradient -->
+    <radialGradient id="pomeloGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFE17D"/>
+      <stop offset="55%" stop-color="#F4B942"/>
+      <stop offset="100%" stop-color="#D48C1C"/>
+    </radialGradient>
+
+    <!-- Gold foil accent -->
+    <linearGradient id="goldFoil" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5D37A"/>
+      <stop offset="50%" stop-color="#D9A441"/>
+      <stop offset="100%" stop-color="#B88024"/>
+    </linearGradient>
+
+    <!-- Book spine gradients -->
+    <linearGradient id="navyBook" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#142032"/>
+      <stop offset="18%" stop-color="#223654"/>
+      <stop offset="100%" stop-color="#1B2B44"/>
+    </linearGradient>
+    <linearGradient id="blueBook" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#004482"/>
+      <stop offset="18%" stop-color="#0A66B8"/>
+      <stop offset="100%" stop-color="#0055A2"/>
+    </linearGradient>
+    <linearGradient id="redBook" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8F2A1E"/>
+      <stop offset="18%" stop-color="#C44333"/>
+      <stop offset="100%" stop-color="#A83426"/>
+    </linearGradient>
+    <linearGradient id="jadeBook" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1F7A6F"/>
+      <stop offset="18%" stop-color="#31B0A1"/>
+      <stop offset="100%" stop-color="#269285"/>
+    </linearGradient>
+
+    <!-- Subtle drop shadow -->
+    <filter id="softShadow" x="-12%" y="-12%" width="128%" height="132%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#1D2D44" flood-opacity="0.14"/>
+    </filter>
+    <filter id="sealShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#8F2A1E" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Base parchment canvas -->
+  <rect width="1440" height="600" rx="14" fill="url(#parchmentBg)"/>
+
+  <!-- Subtle Yongle Dadian vertical vermilion column lines (朱丝栏) -->
+  <g stroke="#B23A2B" stroke-width="0.7" opacity="0.08">
+    <line x1="120" y1="36" x2="120" y2="564"/>
+    <line x1="240" y1="36" x2="240" y2="564"/>
+    <line x1="360" y1="36" x2="360" y2="564"/>
+    <line x1="480" y1="36" x2="480" y2="564"/>
+    <line x1="600" y1="36" x2="600" y2="564"/>
+    <line x1="720" y1="36" x2="720" y2="564"/>
+    <line x1="840" y1="36" x2="840" y2="564"/>
+    <line x1="960" y1="36" x2="960" y2="564"/>
+    <line x1="1080" y1="36" x2="1080" y2="564"/>
+    <line x1="1200" y1="36" x2="1200" y2="564"/>
+    <line x1="1320" y1="36" x2="1320" y2="564"/>
   </g>
 
-  <!-- stacked volumes -->
-  <g transform="translate(860 250)">
-    <rect x="0" y="180" width="360" height="40" rx="3" fill="#1D2D44"/>
-    <rect x="0" y="180" width="18" height="40" fill="#F4B942"/>
-    <rect x="22" y="136" width="330" height="40" rx="3" fill="#2A5D8F"/>
-    <rect x="22" y="136" width="18" height="40" fill="#F4B942"/>
-    <rect x="8" y="92" width="344" height="40" rx="3" fill="#B23A2B"/>
-    <rect x="8" y="92" width="18" height="40" fill="#F4B942"/>
-    <rect x="40" y="48" width="300" height="40" rx="3" fill="#2A9D8F"/>
-    <rect x="40" y="48" width="18" height="40" fill="#F4B942"/>
-    <g stroke="#F7F1E3" stroke-width="2" opacity="0.6">
-      <line x1="300" y1="186" x2="300" y2="214"/>
-      <line x1="310" y1="142" x2="310" y2="170"/>
-      <line x1="315" y1="98" x2="315" y2="126"/>
-      <line x1="300" y1="54" x2="300" y2="82"/>
+  <!-- Classical Ming-dynasty double-ruled border (四周双边) -->
+  <rect x="22" y="22" width="1396" height="556" rx="6" fill="none" stroke="#1D2D44" stroke-width="2.6"/>
+  <rect x="31" y="31" width="1378" height="538" rx="3" fill="none" stroke="#B23A2B" stroke-width="1.2"/>
+
+  <!-- Traditional corner L-ornaments -->
+  <g fill="none" stroke="#B23A2B" stroke-width="1.8" opacity="0.75">
+    <path d="M40 58 V40 H58"/>
+    <path d="M1382 40 H1400 V58"/>
+    <path d="M40 542 V560 H58"/>
+    <path d="M1382 560 H1400 V542"/>
+  </g>
+
+  <!-- Top & bottom classic fish-tail book-fold notches (书口鱼尾) -->
+  <path d="M704 22 L720 38 L736 22 Z" fill="#B23A2B" opacity="0.85"/>
+  <path d="M704 578 L720 562 L736 578 Z" fill="#B23A2B" opacity="0.85"/>
+
+  <!-- ================= LEFT EDITORIAL TYPOGRAPHY BLOCK ================= -->
+
+  <!-- Top eyebrow badge -->
+  <g transform="translate(88 94)">
+    <rect x="0" y="0" width="346" height="30" rx="15" fill="#1D2D44" fill-opacity="0.07" stroke="#1D2D44" stroke-opacity="0.22" stroke-width="1"/>
+    <circle cx="18" cy="15" r="4" fill="#B23A2B"/>
+    <text x="32" y="20" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="600" fill="#1D2D44" letter-spacing="1.8">NJUPT  ·  HANDBOOK &amp; AI AGENT SKILL</text>
+  </g>
+
+  <!-- Main English Serif Title -->
+  <text x="86" y="216" font-family="Georgia, 'Times New Roman', 'Songti SC', serif" font-size="60" font-weight="700" fill="#1D2D44" letter-spacing="0.8">NJUPT Encyclopedia</text>
+
+  <!-- Vermilion Chinese Classical Subtitle -->
+  <text x="90" y="294" font-family="'Songti SC', 'STSong', 'Noto Serif CJK SC', 'SimSun', serif" font-size="44" font-weight="700" fill="#B23A2B" letter-spacing="9">属于南邮的永乐大典</text>
+
+  <!-- Ornamental Divider Line -->
+  <g transform="translate(90 328)">
+    <line x1="0" y1="0" x2="255" y2="0" stroke="#1D2D44" stroke-width="1.8" opacity="0.8"/>
+    <polygon points="270,-5 277,0 270,5 263,0" fill="#D9A441"/>
+    <line x1="285" y1="0" x2="540" y2="0" stroke="#B23A2B" stroke-width="1.2" opacity="0.65"/>
+  </g>
+
+  <!-- Clean 5-Domain Pill Row (pure vector pills, zero emoji rendering risk) -->
+  <g transform="translate(90 364)" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="600">
+    <rect x="0" y="0" width="96" height="34" rx="17" fill="#005BAC" fill-opacity="0.11" stroke="#005BAC" stroke-opacity="0.35"/>
+    <text x="48" y="22.5" text-anchor="middle" fill="#004C91">转专业</text>
+
+    <rect x="110" y="0" width="84" height="34" rx="17" fill="#B23A2B" fill-opacity="0.10" stroke="#B23A2B" stroke-opacity="0.35"/>
+    <text x="152" y="22.5" text-anchor="middle" fill="#9E2F22">留学</text>
+
+    <rect x="208" y="0" width="114" height="34" rx="17" fill="#2A9D8F" fill-opacity="0.11" stroke="#2A9D8F" stroke-opacity="0.38"/>
+    <text x="265" y="22.5" text-anchor="middle" fill="#1D786D">保研考研</text>
+
+    <rect x="336" y="0" width="114" height="34" rx="17" fill="#1D2D44" fill-opacity="0.09" stroke="#1D2D44" stroke-opacity="0.30"/>
+    <text x="393" y="22.5" text-anchor="middle" fill="#1D2D44">校内教务</text>
+
+    <rect x="464" y="0" width="84" height="34" rx="17" fill="#D9A441" fill-opacity="0.17" stroke="#C08926" stroke-opacity="0.45"/>
+    <text x="506" y="22.5" text-anchor="middle" fill="#8C5F11">求职</text>
+  </g>
+
+  <!-- Concise tagline -->
+  <text x="90" y="446" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="17" fill="#465466" letter-spacing="0.8">十卷实战典籍 · 官方规章核验 · 社区争议裁决 · 渐进式按需加载</text>
+
+  <!-- Bottom metadata footer line -->
+  <g transform="translate(90 502)" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#5B697A" letter-spacing="1.2">
+    <text x="0" y="0">10 VOLUMES</text>
+    <text x="108" y="0" fill="#B23A2B">·</text>
+    <text x="128" y="0">8 REGIONS</text>
+    <text x="226" y="0" fill="#B23A2B">·</text>
+    <text x="246" y="0">SKILL.MD READY</text>
+    <text x="382" y="0" fill="#B23A2B">·</text>
+    <text x="402" y="0">CC BY-NC-SA 4.0</text>
+  </g>
+
+  <!-- ================= RIGHT ILLUSTRATION COMPOSITION ================= -->
+
+  <!-- Ambient halo behind encyclopedia stack -->
+  <ellipse cx="1090" cy="340" rx="260" ry="205" fill="url(#bookHalo)"/>
+
+  <!-- Subtle NJUPT Telecom Signal Arcs & Global Constellation -->
+  <g fill="none" stroke="#005BAC" opacity="0.16">
+    <circle cx="1100" cy="315" r="140" stroke-width="1.2" stroke-dasharray="5 6"/>
+    <circle cx="1100" cy="315" r="192" stroke-width="1" stroke-dasharray="3 8"/>
+  </g>
+
+  <!-- Luminous golden flight arc rising from top volume -->
+  <path d="M1010 232 C1060 155, 1170 112, 1285 150" fill="none" stroke="#D9A441" stroke-width="2.2" stroke-dasharray="6 6" opacity="0.85"/>
+  <circle cx="1055" cy="182" r="4" fill="#D9A441"/>
+  <circle cx="1152" cy="134" r="4.5" fill="#005BAC"/>
+  <circle cx="1226" cy="137" r="3.5" fill="#2A9D8F"/>
+
+  <!-- Sleek origami paper airplane soaring along golden arc -->
+  <g transform="translate(1268 122) rotate(14)" filter="url(#softShadow)">
+    <polygon points="0,24 58,0 38,38 22,27" fill="#005BAC"/>
+    <polygon points="0,24 58,0 22,27" fill="#2982CC"/>
+    <polygon points="22,27 38,38 26,38" fill="#1D2D44"/>
+    <polygon points="58,0 22,27 26,38" fill="#B23A2B" opacity="0.9"/>
+  </g>
+
+  <!-- Classic Vermilion Square Seal (南邮大典 朱砂印) -->
+  <g transform="translate(866 78)" filter="url(#sealShadow)">
+    <rect x="0" y="0" width="84" height="84" rx="8" fill="#B23A2B"/>
+    <rect x="5" y="5" width="74" height="74" rx="5" fill="none" stroke="#FAF3E3" stroke-width="1.5" opacity="0.88"/>
+    <text x="24" y="38" text-anchor="middle" font-family="'Songti SC', 'STSong', 'Noto Serif CJK SC', serif" font-size="25" font-weight="700" fill="#FAF3E3">大</text>
+    <text x="60" y="38" text-anchor="middle" font-family="'Songti SC', 'STSong', 'Noto Serif CJK SC', serif" font-size="25" font-weight="700" fill="#FAF3E3">南</text>
+    <text x="24" y="70" text-anchor="middle" font-family="'Songti SC', 'STSong', 'Noto Serif CJK SC', serif" font-size="25" font-weight="700" fill="#FAF3E3">典</text>
+    <text x="60" y="70" text-anchor="middle" font-family="'Songti SC', 'STSong', 'Noto Serif CJK SC', serif" font-size="25" font-weight="700" fill="#FAF3E3">邮</text>
+  </g>
+
+  <!-- Desk shadow ellipse -->
+  <ellipse cx="1095" cy="516" rx="220" ry="18" fill="#1D2D44" opacity="0.12"/>
+
+  <!-- Stacked Ming-style Thread-Bound Encyclopedia Volumes (5 volumes) -->
+  <g filter="url(#softShadow)">
+
+    <!-- Volume 1 (Bottom): Deep Ink Navy — 校内教务与学籍 -->
+    <g transform="translate(876 456)">
+      <rect x="0" y="0" width="430" height="52" rx="6" fill="url(#navyBook)"/>
+      <!-- Gold spine bands -->
+      <rect x="24" y="0" width="12" height="52" fill="url(#goldFoil)"/>
+      <rect x="44" y="0" width="4" height="52" fill="url(#goldFoil)" opacity="0.7"/>
+      <!-- Ivory page block on right edge -->
+      <rect x="358" y="5" width="66" height="42" rx="2" fill="#FBF6E8"/>
+      <g stroke="#CBBCA0" stroke-width="1">
+        <line x1="364" y1="13" x2="418" y2="13"/>
+        <line x1="364" y1="21" x2="418" y2="21"/>
+        <line x1="364" y1="29" x2="418" y2="29"/>
+        <line x1="364" y1="37" x2="418" y2="37"/>
+      </g>
+      <!-- Classical white thread binding (线装订线) -->
+      <g stroke="#FAF3E3" stroke-width="1.6" opacity="0.72">
+        <line x1="78" y1="4" x2="78" y2="48"/>
+        <line x1="78" y1="14" x2="64" y2="14"/>
+        <line x1="78" y1="26" x2="64" y2="26"/>
+        <line x1="78" y1="38" x2="64" y2="38"/>
+      </g>
+      <!-- Title slip (题签) -->
+      <rect x="122" y="13" width="184" height="26" rx="3" fill="#FAF3E3" opacity="0.93"/>
+      <text x="214" y="31" text-anchor="middle" font-family="'Songti SC', 'STSong', 'Noto Serif CJK SC', serif" font-size="14.5" font-weight="700" fill="#1D2D44" letter-spacing="3">卷壹 · 教务与转专业</text>
     </g>
-    <circle cx="300" cy="20" r="18" fill="#F4B942"/>
-    <path d="M300 2 q8 -10 16 -6" stroke="#2A9D8F" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+    <!-- Volume 2: NJUPT Royal Blue — 跨洋飞跃与 DP -->
+    <g transform="translate(898 400)">
+      <rect x="0" y="0" width="400" height="50" rx="6" fill="url(#blueBook)"/>
+      <rect x="22" y="0" width="11" height="50" fill="url(#goldFoil)"/>
+      <rect x="40" y="0" width="3.5" height="50" fill="url(#goldFoil)" opacity="0.75"/>
+      <rect x="332" y="5" width="62" height="40" rx="2" fill="#FBF6E8"/>
+      <g stroke="#CBBCA0" stroke-width="1">
+        <line x1="338" y1="13" x2="388" y2="13"/>
+        <line x1="338" y1="21" x2="388" y2="21"/>
+        <line x1="338" y1="29" x2="388" y2="29"/>
+        <line x1="338" y1="37" x2="388" y2="37"/>
+      </g>
+      <g stroke="#FAF3E3" stroke-width="1.5" opacity="0.72">
+        <line x1="72" y1="4" x2="72" y2="46"/>
+        <line x1="72" y1="15" x2="58" y2="15"/>
+        <line x1="72" y1="35" x2="58" y2="35"/>
+      </g>
+      <rect x="110" y="12" width="186" height="26" rx="3" fill="#FAF3E3" opacity="0.93"/>
+      <text x="203" y="30" text-anchor="middle" font-family="'Songti SC', 'STSong', 'Noto Serif CJK SC', serif" font-size="14.5" font-weight="700" fill="#004C91" letter-spacing="2.5">卷贰 · 留学与历届DP</text>
+    </g>
+
+    <!-- Volume 3: Cinnabar Vermilion Red — 保研规章与考研 -->
+    <g transform="translate(882 346)">
+      <rect x="0" y="0" width="414" height="48" rx="6" fill="url(#redBook)"/>
+      <rect x="24" y="0" width="11" height="48" fill="url(#goldFoil)"/>
+      <rect x="42" y="0" width="3.5" height="48" fill="url(#goldFoil)" opacity="0.75"/>
+      <rect x="346" y="5" width="62" height="38" rx="2" fill="#FBF6E8"/>
+      <g stroke="#CBBCA0" stroke-width="1">
+        <line x1="352" y1="13" x2="402" y2="13"/>
+        <line x1="352" y1="21" x2="402" y2="21"/>
+        <line x1="352" y1="29" x2="402" y2="29"/>
+        <line x1="352" y1="36" x2="402" y2="36"/>
+      </g>
+      <g stroke="#FAF3E3" stroke-width="1.5" opacity="0.72">
+        <line x1="74" y1="4" x2="74" y2="44"/>
+        <line x1="74" y1="15" x2="60" y2="15"/>
+        <line x1="74" y1="33" x2="60" y2="33"/>
+      </g>
+      <rect x="118" y="11" width="184" height="26" rx="3" fill="#FAF3E3" opacity="0.94"/>
+      <text x="210" y="29" text-anchor="middle" font-family="'Songti SC', 'STSong', 'Noto Serif CJK SC', serif" font-size="14.5" font-weight="700" fill="#8F2A1E" letter-spacing="3">卷叁 · 保研与考研录</text>
+    </g>
+
+    <!-- Volume 4: Jade Teal — 求职与薪资祛魅 -->
+    <g transform="translate(918 294)">
+      <rect x="0" y="0" width="366" height="46" rx="6" fill="url(#jadeBook)"/>
+      <rect x="20" y="0" width="10" height="46" fill="url(#goldFoil)"/>
+      <rect x="304" y="5" width="56" height="36" rx="2" fill="#FBF6E8"/>
+      <g stroke="#CBBCA0" stroke-width="1">
+        <line x1="310" y1="13" x2="354" y2="13"/>
+        <line x1="310" y1="21" x2="354" y2="21"/>
+        <line x1="310" y1="29" x2="354" y2="29"/>
+        <line x1="310" y1="35" x2="354" y2="35"/>
+      </g>
+      <rect x="96" y="10" width="174" height="26" rx="3" fill="#FAF3E3" opacity="0.94"/>
+      <text x="183" y="28" text-anchor="middle" font-family="'Songti SC', 'STSong', 'Noto Serif CJK SC', serif" font-size="14.5" font-weight="700" fill="#1D786D" letter-spacing="3">卷肆 · 求职与行业志</text>
+      <!-- Flowing Gold Silk Bookmark -->
+      <path d="M276 46 L276 92 L286 82 L296 92 L296 46 Z" fill="url(#goldFoil)"/>
+    </g>
+
+    <!-- Open Top Folio (symbolizing Living Knowledge Base) -->
+    <g transform="translate(946 226)">
+      <!-- Left open page -->
+      <path d="M0 64 Q72 48 144 64 L138 14 Q70 0 8 16 Z" fill="#FFFDF7" stroke="#CBBCA0" stroke-width="1.3"/>
+      <!-- Right open page -->
+      <path d="M144 64 Q216 48 288 64 L280 16 Q218 0 150 14 Z" fill="#FCF6E6" stroke="#CBBCA0" stroke-width="1.3"/>
+      <!-- Center crease -->
+      <line x1="144" y1="14" x2="144" y2="64" stroke="#B23A2B" stroke-width="1.4" opacity="0.6"/>
+      <!-- Delicate classical text lines on pages -->
+      <g stroke="#1D2D44" stroke-width="1.5" opacity="0.24" stroke-linecap="round">
+        <line x1="28" y1="28" x2="122" y2="25"/>
+        <line x1="25" y1="38" x2="124" y2="35"/>
+        <line x1="22" y1="48" x2="108" y2="46"/>
+        <line x1="166" y1="25" x2="260" y2="28"/>
+        <line x1="164" y1="35" x2="263" y2="38"/>
+        <line x1="166" y1="46" x2="244" y2="48"/>
+      </g>
+      <!-- Glowing AI Sparkle rising from open book -->
+      <g transform="translate(144 -14)">
+        <path d="M0 -18 L4.5 -4.5 L18 0 L4.5 4.5 L0 18 L-4.5 4.5 L-18 0 L-4.5 -4.5 Z" fill="#D9A441"/>
+        <circle cx="0" cy="0" r="3" fill="#FFFDF7"/>
+      </g>
+    </g>
+
+    <!-- Cute Minimalist Golden Pomelo (小柚子 mascot perched on top right of stack) -->
+    <g transform="translate(1254 246)">
+      <!-- Subtle shadow -->
+      <ellipse cx="0" cy="44" rx="22" ry="5" fill="#1D2D44" opacity="0.18"/>
+      <!-- Pear/Pomelo body -->
+      <path d="M0 -24 C12 -24, 18 -10, 24 4 C30 18, 24 40, 0 42 C-24 40, -30 18, -24 4 C-18 -10, -12 -24, 0 -24 Z" fill="url(#pomeloGrad)" stroke="#B87A14" stroke-width="1.2"/>
+      <!-- Highlight -->
+      <ellipse cx="-9" cy="6" rx="5" ry="11" transform="rotate(-14 -9 6)" fill="#FFF8DC" opacity="0.45"/>
+      <!-- Stem & Jade Leaves -->
+      <path d="M0 -24 Q2 -34 7 -37" fill="none" stroke="#6E4C1E" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M2 -27 C14 -38, 30 -35, 34 -24 C22 -18, 10 -20, 2 -27 Z" fill="#2A9D8F"/>
+      <path d="M0 -26 C-10 -34, -22 -31, -24 -22 C-14 -18, -6 -20, 0 -26 Z" fill="#1F7A6F"/>
+    </g>
+
   </g>
 </svg>

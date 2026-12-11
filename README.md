@@ -9,12 +9,12 @@
 *面向南京邮电大学（NJUPT）同学的 **转专业 · 留学 · 保研考研 · 校内教务 · 求职** 全链路实战知识库 & AI Agent Skill*
 
 [![NJUPT Encyclopedia](https://img.shields.io/badge/NJUPT-Encyclopedia-005BAC?style=for-the-badge)](https://github.com/sengo0723/njupt-encyclopedia)
-[![Agent Skill](https://img.shields.io/badge/Agent_Skill-SKILL.md_Ready-E63946?style=for-the-badge)](./SKILL.md)
-[![Modules](https://img.shields.io/badge/Volumes-10_卷_·_8_Regions-F4B942?style=for-the-badge&labelColor=1D2D44)](./references/)
-[![Updated](https://img.shields.io/badge/Data_Window-2024--2026-2A9D8F?style=for-the-badge)](./SKILL.md)
+[![Agent Skill](https://img.shields.io/badge/Agent_Skill-SKILL.md_Ready-B23A2B?style=for-the-badge)](./SKILL.md)
+[![Volumes](https://img.shields.io/badge/Volumes-10_卷_·_8_Regions-D9A441?style=for-the-badge&labelColor=1D2D44)](./references/)
+[![Data Window](https://img.shields.io/badge/Data_Window-2024--2026-2A9D8F?style=for-the-badge)](./SKILL.md)
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-1D2D44?style=for-the-badge)](./LICENSE)
 
-[目录十卷](#-大典目录10-卷专题) · [路线导航](#-全链路导航图) · [必看红线](#-开卷必读8-条南邮红线) · [装进 AI Agent](#-把大典装进你的-ai-agent) · [致谢与初衷](#-致谢与初衷) · [参与续修](#-参与续修contributing)
+[大典目录](#-大典目录10-卷专题) · [路线导航](#-全链路导航图) · [开卷红线](#-开卷必读8-条南邮红线) · [装进 AI Agent](#-把大典装进你的-ai-agent) · [致谢与初衷](#-致谢与初衷) · [参与续修](#-参与续修contributing)
 
 </div>
 
@@ -27,16 +27,19 @@
 不管你的下一站是：
 - 🔄 **大一大二转专业**：2025 级起“转出零门槛 + 转入卡 15%”新政、各热门院系笔机面试真题、课程替代与平转/编级裁决；
 - ✈️ **海外升学**：美 / 港 / 新 / 英 / 澳 / 加 / 欧 / 日 硕博申请，查南邮校友 DP、Bar / List 经验与签证风险；
-- 🎓 **国内保研与考研**：对照南邮最新修订规章（`校发〔2025〕7号`）、本硕博贯通/研支团、保研竞争形势与读研选导红线；
-- 💼 **求职就业**：看清互联网 AI、华为/海思/荣耀、通信芯片/电源/嵌入式、三大运营商及海外本地求职的最新行情与薪资祛魅；
+- 🎓 **国内保研与考研**：对照南邮最新修订规章（`校发〔2025〕7号`）、本硕博贯通/研支团、2026 届计院改考 `408` 与读研选导红线；
+- 💼 **求职就业**：看清互联网 AI、华为/海思/荣耀、通信芯片/电源/嵌入式、三大运营商、考公考编及海外本地求职的最新行情与薪资祛魅；
 
-这里没有空泛的焦虑鸡汤，只有**贴合南邮校情的实操经验**——既能当 Markdown 手册直接翻阅，也能一键装载为 **AI Agent Skill**（兼容 **Antigravity / Codex / Claude Code / Cursor**），按需调用，不塞爆上下文。
+这里没有空泛的焦虑鸡汤，只有**贴合南邮校情的实操经验**，支持两种打开方式：
+
+| 打开方式 | 适合人群 | 核心体验 |
+| :--- | :--- | :--- |
+| **📖 直接翻阅 Markdown 手册** | 想系统浏览某一领域全貌的同学 | 点击下方十卷目录即读，每条标明来源口径（`官方核实 / 一手 / 转述 / 个人观点`）与时效年份 |
+| **🤖 安装为 AI Agent Skill** | 使用 Antigravity / Codex / Claude Code / Cursor 的同学 | 遵循 `SKILL.md` 渐进式按需加载规范，按你的具体背景精准路由对应章节，**规则类问题优先联网核实最新官方原文** |
 
 > 🙌 **这部大典还远不完美。** 我始终保持开放的态度：如果你发现哪里写错了、过时了、说得太绝对，或者某个话题还没覆盖到，非常欢迎直接 [提 Issue](https://github.com/sengo0723/njupt-encyclopedia/issues) 或 [提 PR](https://github.com/sengo0723/njupt-encyclopedia/pulls)，哪怕只是一句“这里不对”也很有帮助。
 
-<div align="center">
-  <img src="./assets/launchpad-desk.jpg" alt="NJUPT Encyclopedia — study abroad, baoyan, and tech career desk" width="88%" />
-</div>
+---
 
 ## 🙏 致谢与初衷
 
@@ -50,6 +53,31 @@
 
 ---
 
+## 🗂️ 大典目录（10 卷专题）
+
+<div align="center">
+  <img src="./assets/encyclopedia-architecture.svg" alt="NJUPT Encyclopedia — 大典十卷与渐进式按需加载全景" width="100%" />
+</div>
+
+<br />
+
+> 项目采用 **Progressive Disclosure（渐进式按需加载）** 架构：`SKILL.md` 作为总控台，10 份专题手册按需展开，内置 `🟢 长期稳定` / `🟡 年度迭代` / `🔴 高动态风控` 三级时效标记，并对社区高频争议均配有**「判官裁决」**。
+
+| 卷 | 专题手册 | 核心内容速览 | 时效分级 |
+| :---: | :--- | :--- | :---: |
+| **01** | [**校内教务、GPA、重修与材料**](references/01_njupt_admin_gpa_retake.md) | 2025 院系调整（AI 院独立/双学位/二学历避坑）、C 语言机考/课程改版、学位 1.8 红线、均分证明、重修与 WES | `🟢/🟡` |
+| **02** | [**南邮匿名 DP 案例库（2023–2027 Fall）**](references/02_njupt_dp_database.md) | 覆盖美 / 港 / 新 / 英 / 澳 / 加 / 欧 / 日 8 大地区历届匿名录取与拒信三维基准 | `🟡` |
+| **03** | [**各地区真实 Bar、List 与口碑**](references/03_regional_bar_and_lists.md) | 港三新二志愿顺位、英国南邮 List 档位、美硕梯度、澳加欧日性价比与就读踩坑 | `🟡` |
+| **04** | [**标化考试与软背景指南**](references/04_tests_and_soft_bg.md) | 南京雅思/GRE/JLPT 考点设备实测、科研/OSPP/GSoC/实习优先级、远离水 EI 与付费科研 | `🟢/🟡` |
+| **05** | [**中介避坑、DIY 与港校面经**](references/05_agency_blacklist_and_diy.md) | 中介常见套路拆解、DIY 时间线与文书去 AI 味、CUHK/PolyU 网申状态查法、HKU/港中深笔面试真题 | `🟢/🟡` |
+| **06** | [**签证风控、预算与换汇防骗**](references/06_visa_budget_career.md) | 2025–2026 美签审查（10043 概念澄清/Check/个案）与加签安调、各国真实学费租房成本、换汇防冻卡红线 | `🔴` |
+| **07** | [**黑话、院校昵称与暗语词典**](references/07_glossary_nicknames_and_slang.md) | 南邮校内简称、海外院校昵称、重名缩写消歧、网申暗语及华为/运营商/升学高频黑话 | `🟢` |
+| **08** | [**多行业就业行情与薪资祛魅**](references/08_career_industries_and_job_hunting.md) | 2026 华为/荣耀/字节/芯片/电源/嵌入式/运营商/考公/海外求职最新行情、三方解约实务与 6 大争议裁决 | `🔴` |
+| **09** | [**保研官方规则、考研与选导红线**](references/09_baoyan_and_path_tradeoffs.md) | 核实至 `校发〔2025〕7号`：首考制/六级门槛、本硕博/研支团、计院改考 `408`、选导卡盲审红线与双线博弈 | `🟡` |
+| **10** | [**南邮转专业全攻略与过渡避坑**](references/10_major_transfer_guide.md) | 2025 级起转出零门槛/转入卡 15% 新政、各院笔机面试真题、13 门免跑章替换、30 学分编级线与 5 大争议裁决 | `🟡` |
+
+---
+
 ## 🧭 全链路导航图
 
 不知道先翻哪一卷？按你当前所处的阶段顺着路线走：
@@ -58,42 +86,35 @@
 flowchart LR
     Start(["🍊 刚拿到南邮学生卡 / 准备规划"]) --> Q{"你当前的核心目标？"}
 
-    Q -->|"🔄 大一大二转专业"| T1["10 转专业全攻略 · 考核/替换/避坑"]
+    Q -->|"🔄 大一大二转专业"| T1["卷 10 · 转专业全攻略<br/>考核 / 替换 / 30学分编级"]
     T1 --> A1
 
-    Q -->|"✈️ 跨洋留学"| A1["01 校内教务 · 重修 · 均分 · WES"]
-    A1 --> A2["02 历届匿名 DP & 03 地区 Bar / List"]
-    A2 --> A3["04 标化/软背景 & 05 DIY/避坑"]
-    A3 --> A4["06 美加签证/背调 & 预算换汇"]
+    Q -->|"✈️ 跨洋留学"| A1["卷 01 · 校内教务 / 重修 / 均分 / WES"]
+    A1 --> A2["卷 02 · 匿名 DP & 卷 03 · 地区 Bar / List"]
+    A2 --> A3["卷 04 · 标化软背景 & 卷 05 · DIY / 避坑"]
+    A3 --> A4["卷 06 · 签证审查 & 预算换汇"]
 
-    Q -->|"🎓 保研 / 考研 / 双线"| B1["09 保研官方规则 · 考研 · 选导红线"]
+    Q -->|"🎓 保研 / 考研 / 双线"| B1["卷 09 · 保研官方规则 / 考研 408 / 选导红线"]
     B1 --> B2{"首考制 vs 重修刷分<br/>签字前最终抉择"}
-    B2 -->|"放弃保研出国"| A1
+    B2 -->|"书面放弃保研出国"| A1
     B2 -->|"锁定国内读研"| C1
 
-    Q -->|"💼 就业 / 读研ROI评估"| C1["08 多行业求职行情 · 薪资祛魅 · 判官裁决"]
+    Q -->|"💼 就业 / 读研 ROI 评估"| C1["卷 08 · 多行业求职 / 运营商 / 考公 / 6 大裁决"]
 
-    Dict["07 黑话 · 院校昵称 · 状态暗语词典"] -.->|"随时查词消歧"| A2
+    Dict["卷 07 · 黑话 / 昵称 / 状态暗语消歧词典"] -.->|"随时查词防误读"| A2
+
+    classDef hub fill:#1D2D44,stroke:#1D2D44,color:#FAF3E3,font-weight:bold;
+    classDef campus fill:#EBF3FA,stroke:#005BAC,color:#004482;
+    classDef abroad fill:#FCEFEB,stroke:#B23A2B,color:#8F2A1E;
+    classDef grad fill:#EAF7F5,stroke:#2A9D8F,color:#1A6E64;
+    classDef career fill:#FDF5E2,stroke:#C79332,color:#7A510C;
+
+    class Start,Q,B2 hub;
+    class T1,A1 campus;
+    class A2,A3,A4 abroad;
+    class B1 grad;
+    class C1,Dict career;
 ```
-
----
-
-## 🗂️ 大典目录（10 卷专题）
-
-> 项目采用 **Progressive Disclosure（渐进式按需加载）** 架构：`SKILL.md` 作为总控台，10 份专题手册按需展开，内置 `🟢 长期稳定` / `🟡 年度迭代` / `🔴 高动态风控` 三级时效标记，并对社区高频争议均配有**「判官裁决」**。
-
-| 卷 | 专题手册 | 核心内容速览 | 时效分级 |
-| :---: | :--- | :--- | :---: |
-| **01** | [**校内教务、GPA、重修与材料**](references/01_njupt_admin_gpa_retake.md) | 2025 院系调整（AI 院独立/双学位/二学历避坑）、C 语言机考/课程改版、均分证明、重修与 WES | `🟢/🟡` |
-| **02** | [**南邮匿名 DP 案例库（2023–2027 Fall）**](references/02_njupt_dp_database.md) | 覆盖美 / 港 / 新 / 英 / 澳 / 加 / 欧 / 日 8 大地区历届匿名录取与拒信三维基准 | `🟡` |
-| **03** | [**各地区真实 Bar、List 与口碑**](references/03_regional_bar_and_lists.md) | 港三新二志愿顺位、英国南邮 List 档位、美硕梯度、澳加欧日性价比与就读踩坑 | `🟡` |
-| **04** | [**标化考试与软背景指南**](references/04_tests_and_soft_bg.md) | 南京雅思/GRE/JLPT 考点设备实测、科研/OSPP/GSoC/实习优先级、远离水 EI 与付费科研 | `🟢/🟡` |
-| **05** | [**中介避坑、DIY 与港校面经**](references/05_agency_blacklist_and_diy.md) | 中介常见套路拆解、DIY 时间线与文书去 AI 味、CUHK/PolyU 网申状态查法、HKU/港中深笔面试真题 | `🟢/🟡` |
-| **06** | [**签证风控、预算与换汇防骗**](references/06_visa_budget_career.md) | 2025–2026 美签审查（10043 概念澄清/Check/个案）与加签安调、各国真实学费租房成本、换汇防冻卡红线 | `🔴` |
-| **07** | [**黑话、院校昵称与暗语词典**](references/07_glossary_nicknames_and_slang.md) | 南邮校内简称、海外院校昵称、重名缩写消歧、网申暗语及华为/运营商/转专业高频黑话 | `🟢` |
-| **08** | [**多行业就业行情与薪资祛魅**](references/08_career_industries_and_job_hunting.md) | 2026 华为/荣耀/字节/运营商/芯片/电源/嵌入式/海外求职最新行情、工程底线与 5 大争议裁决 | `🔴` |
-| **09** | [**保研官方规则、考研与选导红线**](references/09_baoyan_and_path_tradeoffs.md) | 核实至 `校发〔2025〕7号`：首考制/六级门槛、本硕博/研支团、考研选导卡盲审红线与双线博弈 | `🟡` |
-| **10** | [**南邮转专业全攻略与过渡避坑**](references/10_major_transfer_guide.md) | 2025 级起转出零门槛/转入卡 15% 新政、各院笔机面试真题、课程替代、转任选/免修与 5 大争议裁决 | `🟡` |
 
 ---
 
@@ -103,12 +124,12 @@ flowchart LR
 
 1. **算术均分证明已停开（2025 秋起，校友多次实地确认）**：教务处仅出加权绩点版，不再为自拟算术均分盖章（刷全校任选课拉算术均分意义大减，但任选课仍计入 WES）。
 2. **保研执行「首考制」且与出国不可兼得**：`校发〔2025〕7号` 已全校统一按**首考绩点**算推免智育排名，且常规通道硬卡**本校六级 425+**；按《本科学生办理成绩单的暂行规定》，保研学生原则上在研究生毕业前不允许办理出国成绩单——**决定出国必须在签字前书面放弃保研**。
-3. **美加签证风险（分清官方与个案）**：10043 没有官方高校名单，南邮目前不在美国实体清单上；但有美校因自身筛查政策对南邮 PhD 录取者不给 funding 的个案，美签 Check、加签安调也常见——**录取后问清 funding 政策、预留签证时间；DS-160 专业名称务必与 I-20 逐字一致**，切勿自行脑补敏感词。
+3. **美加签证风险（分清官方与个案）**：10043 没有官方高校名单，南邮目前不在美国实体清单和国防部 1286 清单上；但有美校因自身筛查政策对南邮 PhD 录取者不给 funding 的个案，美签 Check、加签安调也常见——**录取后问清 funding 政策、预留签证时间；DS-160 专业名称务必与 I-20 逐字一致**，切勿自行脑补敏感词。
 4. **NTU EEE 志愿顺位坑（校友经验）**：第一志愿出结果前后续志愿常不推进且默拒常见——**第一志愿放最想去且把握较大的项目，别把最卷的项目放第一**。
 5. **不建议买付费科研、发水 EI**：3 万左右付费科研对申请提升很有限；付费即录的低质量会议论文对申博可能是负面信号，别指望它加分。
 6. **三大高频低级翻车点**：线上成绩单未发邮件点“更新支付状态→重发”绝不截预览图；毕业前开齐在校证明；**严禁私人换汇/C2C/U 卡交学费**（极易涉案冻卡）。
 7. **中介与语培清醒原则**：警惕天价打包、合同限单专业、捆绑付费科研与高返佣语培；申澳洲善用免费正规校代。
-8. **就业与应届生身份红线**：授课硕申请期 **GPA 权重最大**，求职期 **实习经历权重最大**；**先正式入职交社保再去读 1 年海硕**，不少企业校招不再认应届身份（以各企业招聘公告为准）。
+8. **就业与应届生身份红线**：授课硕申请期 **GPA 权重最大**，求职期 **实习经历权重最大**；**先正式入职交社保再去读 1 年海硕**，不少企业校招不再认应届身份（以各企业招聘公告为准）；**切勿为应付就业率催促乱签三方协议**。
 
 ---
 
@@ -126,7 +147,7 @@ git clone https://github.com/sengo0723/njupt-encyclopedia.git ~/.agents/skills/n
 ```
 
 <details>
-<summary><b>其他 AI 工具安装路径（Cursor / Claude Code）</b></summary>
+<summary><b>其他 AI 工具安装路径（Cursor / Claude Code）与日常更新</b></summary>
 
 ```bash
 # Cursor
@@ -134,16 +155,19 @@ git clone https://github.com/sengo0723/njupt-encyclopedia.git ~/.cursor/skills/n
 
 # Claude Code
 git clone https://github.com/sengo0723/njupt-encyclopedia.git ~/.claude/skills/njupt-encyclopedia
+
+# 后续同步最新更新（以 Antigravity / Codex 为例）
+git -C ~/.agents/skills/njupt-encyclopedia pull
 ```
 
 </details>
 
 ### 装好后可以这样直接问它
 
-> 💬 *“大一想从材料/经管转计软或通工，新政下笔面试怎么准备？转进去后课程替代怎么办？”*  
+> 💬 *“大一想从材料/经管转计软或通工，新政下笔面试怎么准备？转进去后课程替代和 30 学分编级线怎么算？”*  
 > 💬 *“我是南邮大二通信，如果重修刷高数，对保研和出国分别有什么影响？”*  
 > 💬 *“南邮计院均分 86 想申香港和新加坡，CUHK / HKU / NTU / PolyU 怎么定梯度和排志愿？”*  
-> 💬 *“2026 年华为 13A 和苏南电信/移动市局怎么选？南邮本科不读研能进哪些赛道？”*  
+> 💬 *“2026 年华为 13A、苏南电信/移动市局和考公怎么权衡？南邮本科不读研能进哪些赛道？”*  
 > 💬 *“手里有保研资格但又想申 27fall 美硕/港硕，时间线和承诺书有什么死线？”*
 
 ---

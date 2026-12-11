@@ -1,46 +1,46 @@
 <div align="center">
 
-<img src="./assets/hero-banner.jpg" alt="NJUPT AirMail — PAR AVION · FROM XIANLIN TO THE WORLD" width="100%" />
+<img src="./assets/hero-banner.svg" alt="NJUPT Encyclopedia · 属于南邮的永乐大典" width="100%" />
 
-# ✉️ NJUPT AirMail · 南邮航空信
+# 📚 NJUPT Encyclopedia
 
-**PAR AVION · 从仙林与三牌楼寄往全世界的开源升学与求职飞跃指南**
+**属于南邮的永乐大典**
 
-*面向南京邮电大学（NJUPT）同学的 **转专业 · 留学飞跃 · 保研考研 · 职业求职** 全链路实战知识库 & AI Agent Skill*
+*面向南京邮电大学（NJUPT）同学的 **转专业 · 留学 · 保研考研 · 校内教务 · 求职** 全链路实战知识库 & AI Agent Skill*
 
-[![PAR AVION](https://img.shields.io/badge/PAR_AVION-NJUPT_AirMail-005BAC?style=for-the-badge&logo=paper-plane&logoColor=white)](https://github.com/sengo0723/njupt-flying-guide)
+[![NJUPT Encyclopedia](https://img.shields.io/badge/NJUPT-Encyclopedia-005BAC?style=for-the-badge)](https://github.com/sengo0723/njupt-encyclopedia)
 [![Agent Skill](https://img.shields.io/badge/Agent_Skill-SKILL.md_Ready-E63946?style=for-the-badge)](./SKILL.md)
-[![Modules](https://img.shields.io/badge/Modules-10_Stamps_·_8_Regions-F4B942?style=for-the-badge&labelColor=1D2D44)](./references/)
+[![Modules](https://img.shields.io/badge/Volumes-10_卷_·_8_Regions-F4B942?style=for-the-badge&labelColor=1D2D44)](./references/)
 [![Updated](https://img.shields.io/badge/Data_Window-2024--2026-2A9D8F?style=for-the-badge)](./SKILL.md)
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-1D2D44?style=for-the-badge)](./LICENSE)
 
-[拆开信封](#-信封里装了什么10-枚航空邮票) · [航线导航](#-全链路起飞导航图) · [避坑红线](#-起飞前安检8-条南邮必看红线) · [装进 AI Agent](#-把航空信装进你的-ai-agent) · [投递明信片](#-向航空信箱投递新明信片)
+[目录十卷](#-大典目录10-卷专题) · [路线导航](#-全链路导航图) · [必看红线](#-开卷必读8-条南邮红线) · [装进 AI Agent](#-把大典装进你的-ai-agent) · [参与续修](#-参与续修contributing)
 
 </div>
 
 ---
 
-## 📮 为什么叫「南邮航空信」？
+## 📖 为什么叫「NJUPT Encyclopedia」？
 
-南邮天生带着一个**“邮”**字。曾经的**航空信（AirMail / Par Avion）**，红蓝斜纹信封一封，漂洋过海传递坐标与讯息；今天，这封开源航空信写给每一位站在本科或研究生分叉路口的**小柚子**——
+《永乐大典》把散落各处的典籍汇编成一部大书。这个项目想做的是同一件事：把一届又一届南邮同学在群聊、论坛和口口相传里留下的经验——选课重修、转专业、保研考研、留学申请、求职行情——汇编成一部**属于南邮的大典**，写给每一位站在本科或研究生分叉路口的**小柚子**。
 
 不管你的下一站是：
-- 🔄 **大一大二转专业**：2026“转出放开 + 转入卡 15% + 7 院笔试斩杀线”新趋势、各热门院系笔机面试真题、13 门平台课免跑章替代与平转/编级裁决；
-- ✈️ **跨洋飞跃**：美 / 港 / 新 / 英 / 澳 / 加 / 欧 / 日 硕博申请，查南邮真实 Bar、List、匿名 DP 与签证风控；
-- 🎓 **国内保研与考研**：对照南邮最新修订规章（`校发〔2025〕7号`）、本硕博贯通/研支团、2026 985 向下挤压实况与读研选导卡盲审红线；
-- 💼 **职场起飞**：看清互联网 AI、华为/海思/荣耀、通信芯片/电源/嵌入式、三大运营商及海外本地求职的 2026 最新行情与薪资祛魅；
+- 🔄 **大一大二转专业**：2025 级起“转出零门槛 + 转入卡 15%”新政、各热门院系笔机面试真题、课程替代与平转/编级裁决；
+- ✈️ **海外升学**：美 / 港 / 新 / 英 / 澳 / 加 / 欧 / 日 硕博申请，查南邮校友 DP、Bar / List 经验与签证风险；
+- 🎓 **国内保研与考研**：对照南邮最新修订规章（`校发〔2025〕7号`）、本硕博贯通/研支团、保研竞争形势与读研选导红线；
+- 💼 **求职就业**：看清互联网 AI、华为/海思/荣耀、通信芯片/电源/嵌入式、三大运营商及海外本地求职的最新行情与薪资祛魅；
 
-这里没有空泛的焦虑鸡汤，只有**贴合南邮校情的实操坐标**——既能当 Markdown 手册直接翻阅，也能一键装载为 **AI Agent Skill**（兼容 **Antigravity / Codex / Claude Code / Cursor**），按需调用，不塞爆上下文。
+这里没有空泛的焦虑鸡汤，只有**贴合南邮校情的实操经验**——既能当 Markdown 手册直接翻阅，也能一键装载为 **AI Agent Skill**（兼容 **Antigravity / Codex / Claude Code / Cursor**），按需调用，不塞爆上下文。
 
 <div align="center">
-  <img src="./assets/launchpad-desk.jpg" alt="NJUPT AirMail Launchpad Desk — Study Abroad, Baoyan, and Tech Career" width="88%" />
+  <img src="./assets/launchpad-desk.jpg" alt="NJUPT Encyclopedia — study abroad, baoyan, and tech career desk" width="88%" />
 </div>
 
 ---
 
-## 🧭 全链路起飞导航图
+## 🧭 全链路导航图
 
-不知道先拆哪一封？按你当前所处的阶段顺着航线走：
+不知道先翻哪一卷？按你当前所处的阶段顺着路线走：
 
 ```mermaid
 flowchart LR
@@ -66,11 +66,11 @@ flowchart LR
 
 ---
 
-## 🗂️ 信封里装了什么？（10 枚航空邮票）
+## 🗂️ 大典目录（10 卷专题）
 
 > 项目采用 **Progressive Disclosure（渐进式按需加载）** 架构：`SKILL.md` 作为总控台，10 份专题手册按需展开，内置 `🟢 长期稳定` / `🟡 年度迭代` / `🔴 高动态风控` 三级时效标记，并对社区高频争议均配有**「判官裁决」**。
 
-| 邮票编号 | 专题手册 | 核心内容速览 | 时效分级 |
+| 卷 | 专题手册 | 核心内容速览 | 时效分级 |
 | :---: | :--- | :--- | :---: |
 | **01** | [**校内教务、GPA、重修与材料**](references/01_njupt_admin_gpa_retake.md) | 2025 院系调整（AI 院独立/双学位/二学历避坑）、C 语言机考/课程改版、均分证明、重修与 WES | `🟢/🟡` |
 | **02** | [**南邮匿名 DP 案例库（2023–2027 Fall）**](references/02_njupt_dp_database.md) | 覆盖美 / 港 / 新 / 英 / 澳 / 加 / 欧 / 日 8 大地区历届匿名录取与拒信三维基准 | `🟡` |
@@ -81,11 +81,11 @@ flowchart LR
 | **07** | [**黑话、院校昵称与暗语词典**](references/07_glossary_nicknames_and_slang.md) | 南邮校内简称、海外院校昵称、重名缩写消歧、网申暗语及华为/运营商/转专业高频黑话 | `🟢` |
 | **08** | [**多行业就业行情与薪资祛魅**](references/08_career_industries_and_job_hunting.md) | 2026 华为/荣耀/字节/运营商/芯片/电源/嵌入式/海外求职最新行情、工程底线与 5 大争议裁决 | `🔴` |
 | **09** | [**保研官方规则、考研与选导红线**](references/09_baoyan_and_path_tradeoffs.md) | 核实至 `校发〔2025〕7号`：首考制/六级门槛、本硕博/研支团、考研选导卡盲审红线与双线博弈 | `🟡` |
-| **10** | [**南邮转专业全攻略与过渡避坑**](references/10_major_transfer_guide.md) | 2026 转出放开/转入卡 15% 新政、各院笔机面试真题、13 门免跑章替换、转任选/免修与 5 大争议裁决 | `🟡` |
+| **10** | [**南邮转专业全攻略与过渡避坑**](references/10_major_transfer_guide.md) | 2025 级起转出零门槛/转入卡 15% 新政、各院笔机面试真题、课程替代、转任选/免修与 5 大争议裁决 | `🟡` |
 
 ---
 
-## 🚨 起飞前安检：8 条南邮必看红线
+## 🚨 开卷必读：8 条南邮红线
 
 在翻开任何攻略前，先把这 8 条最容易让人白干一年的红线刻在心里：
 
@@ -100,9 +100,9 @@ flowchart LR
 
 ---
 
-## 🤖 把航空信装进你的 AI Agent
+## 🤖 把大典装进你的 AI Agent
 
-本项目遵循开放的 **`SKILL.md`** 规范，安装后你的 AI 助手会自动具备「南邮升学与求职领航员」能力，并在你提问时精准加载对应章节，不会浪费 Token。
+本项目遵循开放的 **`SKILL.md`** 规范，安装后你的 AI 助手会自动具备「南邮升学与求职顾问」能力，并在你提问时精准加载对应章节，不会浪费 Token。
 
 - **规则类问题「官方原文优先」防误导机制**：内置强制核验协议——遇到保研/转专业/学籍/海外 DDL/签证等有明确答案的规则类问题，Agent 会**优先联网检索截至当前的最新官方原文**，再结合手册里的实操暗坑与争议判官结论作答，避免仅凭口耳相传产生原则性错误。
 
@@ -110,7 +110,7 @@ flowchart LR
 
 **Antigravity / Codex：**
 ```bash
-git clone https://github.com/sengo0723/njupt-flying-guide.git ~/.agents/skills/njupt-flying-guide
+git clone https://github.com/sengo0723/njupt-encyclopedia.git ~/.agents/skills/njupt-encyclopedia
 ```
 
 <details>
@@ -118,17 +118,17 @@ git clone https://github.com/sengo0723/njupt-flying-guide.git ~/.agents/skills/n
 
 ```bash
 # Cursor
-git clone https://github.com/sengo0723/njupt-flying-guide.git ~/.cursor/skills/njupt-flying-guide
+git clone https://github.com/sengo0723/njupt-encyclopedia.git ~/.cursor/skills/njupt-encyclopedia
 
 # Claude Code
-git clone https://github.com/sengo0723/njupt-flying-guide.git ~/.claude/skills/njupt-flying-guide
+git clone https://github.com/sengo0723/njupt-encyclopedia.git ~/.claude/skills/njupt-encyclopedia
 ```
 
 </details>
 
 ### 装好后可以这样直接问它
 
-> 💬 *“大一想从材料/经管转计软或通工，2026 新政下笔面试怎么准备？转进去后 13 门免跑章课怎么替？”*  
+> 💬 *“大一想从材料/经管转计软或通工，新政下笔面试怎么准备？转进去后课程替代怎么办？”*  
 > 💬 *“我是南邮大二通信，如果重修刷高数，对保研和出国分别有什么影响？”*  
 > 💬 *“南邮计院均分 86 想申香港和新加坡，CUHK / HKU / NTU / PolyU 怎么定梯度和排志愿？”*  
 > 💬 *“2026 年华为 13A 和苏南电信/移动市局怎么选？南邮本科不读研能进哪些赛道？”*  
@@ -143,9 +143,9 @@ git clone https://github.com/sengo0723/njupt-flying-guide.git ~/.claude/skills/n
 
 ---
 
-## 💌 向航空信箱投递新明信片（Contributing）
+## 💌 参与续修（Contributing）
 
-开源飞跃手册的生命力来自一届又一届校友的接力。非常欢迎通过 **Pull Request** 或 **Issue** 向信箱投递最新情报：
+大典的生命力来自一届又一届校友的接力续修。非常欢迎通过 **Pull Request** 或 **Issue** 补充或纠正内容：
 
 - **✈️ 投递匿名 DP**：请注明 `申请季（如 27fall / 28fall）· 专业大类 · 均分/GPA · 语言标化 · 核心软背景 · 录取/拒信结果`；
 - **🏛️ 更新校内政策**：南邮最新教务证明流程、推免细则微调、重修与学分政策变动；
@@ -156,7 +156,7 @@ git clone https://github.com/sengo0723/njupt-flying-guide.git ~/.claude/skills/n
 
 <div align="center">
 
-**愿每一封从南邮寄出的航空信，都能准点抵达理想的彼岸。✉️✈️**
+**愿每一位南邮人，都能在大典里找到下一步的答案。📚**
 
 Released under [CC BY-NC-SA 4.0](./LICENSE)（署名 · 非商业性使用 · 相同方式共享）· Made for every NJUPTer 🍊
 

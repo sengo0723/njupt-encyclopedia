@@ -1,6 +1,6 @@
 ---
 name: njupt-flying-guide
-description: NJUPT Flying Guide (南邮留学飞跃指南) — Nanjing University of Posts and Telecommunications study-abroad, baoyan (postgraduate recommendation), and career guidance: GPA/retake/transcript admin workflows, official tuimian rules and baoyan-vs-abroad tradeoffs, anonymized 2023-2027 Fall admission DP benchmarks, regional bar/list evaluations (US, HK, SG, UK, AU, CA, EU, JP), agency pitfalls, visa risk notes, and multi-industry job-hunting/salary insights (2024-2026). Use when advising NJUPT students on overseas graduate applications, NJUPT baoyan/tuimian rules and path decisions, GPA/WES/retake strategies, school selection, agency pitfalls, visa risks, or tech/ICT/overseas job hunting.
+description: NJUPT AirMail / Flying Guide (南邮航空信 · 南邮升学与求职飞跃指南) — Nanjing University of Posts and Telecommunications all-in-one handbook for study abroad, baoyan/kaoyan (postgraduate recommendation & entrance exam), major transfer (转专业), campus academics, and career job hunting: GPA/retake/transcript admin workflows, official tuimian & major-transfer rules, anonymized 2023-2027 Fall admission DP benchmarks, regional bar/list evaluations (US, HK, SG, UK, AU, CA, EU, JP), agency pitfalls, visa risk notes, and 2024-2026 multi-industry career/salary insights. Use when advising NJUPT students on major transfer (转专业), overseas graduate applications, NJUPT baoyan/tuimian/kaoyan rules and path decisions, GPA/WES/retake strategies, school selection, agency pitfalls, visa risks, or tech/ICT/operator/overseas job hunting.
 ---
 
 # NJUPT Flying Guide（南邮留学飞跃指南）
@@ -20,8 +20,9 @@ description: NJUPT Flying Guide (南邮留学飞跃指南) — Nanjing Universit
 | 中介常见套路避雷、DIY 策略、文书去 AI 味、CUHK/PolyU 网申状态查询、HKU/港中深笔面试真题 | [05_agency_blacklist_and_diy.md](references/05_agency_blacklist_and_diy.md) |
 | 2025–2026 美加签证/10043/安调预警、各地区真实学费租房、换汇防冻卡 | [06_visa_budget_career.md](references/06_visa_budget_career.md) |
 | 留学圈黑话、院校昵称、重名缩写歧义、网申状态暗语（三锁/ABC/推研）与常见玩梗消歧 | [07_glossary_nicknames_and_slang.md](references/07_glossary_nicknames_and_slang.md) |
-| 各行业就业行情（互联网/AI/华为荣耀/通信芯片/网安/金融/运营商/海外找工）、面试技巧与薪资祛魅 | [08_career_industries_and_job_hunting.md](references/08_career_industries_and_job_hunting.md) |
-| 南邮保研（推免）官方规则（校发〔2025〕7号）、首考制/六级门槛、保研 vs 出国双线博弈与避坑 | [09_baoyan_and_path_tradeoffs.md](references/09_baoyan_and_path_tradeoffs.md) |
+| 各行业就业行情（互联网/AI/华为荣耀/通信芯片/网安/运营商/电源/海外找工）、面试技巧、薪资祛魅与争议判官裁决 | [08_career_industries_and_job_hunting.md](references/08_career_industries_and_job_hunting.md) |
+| 南邮保研（推免）官方规则（校发〔2025〕7号）、本硕博/研支团、国内考研与选导卡盲审红线、保研 vs 出国双线博弈 | [09_baoyan_and_path_tradeoffs.md](references/09_baoyan_and_path_tradeoffs.md) |
+| 南邮转专业全攻略（2026 转出放开/转入卡 15% 新政、各院笔机面试真题、13 门免跑章替换、转任选/免修/编级与争议裁决） | [10_major_transfer_guide.md](references/10_major_transfer_guide.md) |
 
 ---
 
@@ -54,7 +55,9 @@ description: NJUPT Flying Guide (南邮留学飞跃指南) — Nanjing Universit
 |---|---|---|
 | **南邮均分证明** | 可自拟算术均分证明去 251 室盖章 `(2024-06)` | **算术均分证明已停开/无效，仅认加权绩点版** `(2025-09)` |
 | **南邮重修费** | 100 元/学分 `(2024)` | **25 级起涨至 150 元/学分** `(2025-01)` |
-| **南邮推免政策** | 各学院对重修认定宽严不一、全校名额约 666 人 `(2024–2025)` | **校发〔2025〕7号统一执行首考绩点制 + 本校六级 425+（特长路线四级 425+）；2026 届全校拟推荐增至 800 人（含波特兰 26 人）** `(2025–2026)` |
+| **南邮推免政策** | 各学院对重修认定宽严不一、全校名额约 666 人 `(2024–2025)` | **校发〔2025〕7号统一执行首考绩点制 + 本校六级 425+（特长路线四级 425+）；2026 届拟推荐增至 800 人（含波特兰 26 人），但 985 向下挤压加剧** `(2025–2026)` |
+| **南邮转专业与院系** | 原专业前 50% 可转出（上限 15%）、自动化与 AI 合署 `(2024)` | **2026 转出放开但转入卡 15% + 7 院笔试斩杀线 + 13 门平台课免跑章替换；2025-05 AI 院独立（划入大数据），新增“物流管理+AI”正规双学士学位** `(2025–2026)` |
+| **南邮就业基本盘** | 华为通软“点击就送”、三大运营商稳定保底 `(2024–2025)` | **2026 华为通软骤冷全转 AI + 985 涌入华清池；运营商保底神坛跌落（南邮本 < 双非硕）；字节 27 秋招首增 AI 全栈/Agent 岗** `(2026-05 / 08)` |
 | **南邮中外合办** | 波特兰学院在办 `(2024)` | **波特兰学院不续约，2025 新增欧洲塞浦路斯学院** `(2025-09)` |
 | **美国签证/10043** | 普遍认为南邮不在清单、美签宽松 `(2024-06)` | **UA PhD 背调卡 funding** `(2025-07)`；**TAMU PhD 拒 F1 预警、美签 Check 50 天** `(2026-12)` |
 | **加拿大签证/移民** | 硕士毕业直给 PR 通道尚存 `(2024初)` | **BC PNP 收紧+取消直给 PR** `(2024-04)`；**赴加安调比例显著升高** `(2026-12)` |

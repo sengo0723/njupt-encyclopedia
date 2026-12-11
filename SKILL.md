@@ -1,6 +1,6 @@
 ---
 name: njupt-flying-guide
-description: NJUPT Flying Guide (南邮留学飞跃指南) — Nanjing University of Posts and Telecommunications study-abroad and career guidance, GPA/retake/transcript admin workflows, anonymized 2023-2027 Fall admission DP benchmarks, regional bar/list evaluations (US, HK, SG, UK, AU, CA, EU, JP), agency pitfalls, visa risk notes, and multi-industry job-hunting/salary insights (2024-2026). Use when advising NJUPT students on overseas graduate applications, GPA/WES/retake strategies, school selection, agency pitfalls, visa risks, or tech/ICT/overseas job hunting.
+description: NJUPT Flying Guide (南邮留学飞跃指南) — Nanjing University of Posts and Telecommunications study-abroad, baoyan (postgraduate recommendation), and career guidance: GPA/retake/transcript admin workflows, official tuimian rules and baoyan-vs-abroad tradeoffs, anonymized 2023-2027 Fall admission DP benchmarks, regional bar/list evaluations (US, HK, SG, UK, AU, CA, EU, JP), agency pitfalls, visa risk notes, and multi-industry job-hunting/salary insights (2024-2026). Use when advising NJUPT students on overseas graduate applications, NJUPT baoyan/tuimian rules and path decisions, GPA/WES/retake strategies, school selection, agency pitfalls, visa risks, or tech/ICT/overseas job hunting.
 ---
 
 # NJUPT Flying Guide（南邮留学飞跃指南）
@@ -13,7 +13,7 @@ description: NJUPT Flying Guide (南邮留学飞跃指南) — Nanjing Universit
 
 | 用户问题场景 | 必读参考文件 |
 |---|---|
-| 成绩单、均分/排名证明、盖章地点、重修刷分、删课、WES、推荐信、保研冲突、毕设离校 | [01_njupt_admin_gpa_retake.md](references/01_njupt_admin_gpa_retake.md) |
+| 成绩单、均分/排名证明、盖章地点、重修刷分、删课、WES、推荐信、毕设离校 | [01_njupt_admin_gpa_retake.md](references/01_njupt_admin_gpa_retake.md) |
 | 查南邮历年匿名录取/拒信案例（2023–2027 Fall 美/港/新/英/澳/加/欧/日 DP） | [02_njupt_dp_database.md](references/02_njupt_dp_database.md) |
 | 评估各地区院校对南邮的真实 Bar、List 认定、专业梯度与就读口碑 | [03_regional_bar_and_lists.md](references/03_regional_bar_and_lists.md) |
 | 南京雅思/GRE/JLPT 考点实测、标化备考、科研/付费论文/OSPP/GSoC/实习优先级 | [04_tests_and_soft_bg.md](references/04_tests_and_soft_bg.md) |
@@ -21,6 +21,7 @@ description: NJUPT Flying Guide (南邮留学飞跃指南) — Nanjing Universit
 | 2025–2026 美加签证/10043/安调预警、各地区真实学费租房、换汇防冻卡 | [06_visa_budget_career.md](references/06_visa_budget_career.md) |
 | 留学圈黑话、院校昵称、重名缩写歧义、网申状态暗语（三锁/ABC/推研）与常见玩梗消歧 | [07_glossary_nicknames_and_slang.md](references/07_glossary_nicknames_and_slang.md) |
 | 各行业就业行情（互联网/AI/华为荣耀/通信芯片/网安/金融/运营商/海外找工）、面试技巧与薪资祛魅 | [08_career_industries_and_job_hunting.md](references/08_career_industries_and_job_hunting.md) |
+| 南邮保研（推免）官方规则（校发〔2025〕7号）、首考制/六级门槛、保研 vs 出国双线博弈与避坑 | [09_baoyan_and_path_tradeoffs.md](references/09_baoyan_and_path_tradeoffs.md) |
 
 ---
 
@@ -53,6 +54,7 @@ description: NJUPT Flying Guide (南邮留学飞跃指南) — Nanjing Universit
 |---|---|---|
 | **南邮均分证明** | 可自拟算术均分证明去 251 室盖章 `(2024-06)` | **算术均分证明已停开/无效，仅认加权绩点版** `(2025-09)` |
 | **南邮重修费** | 100 元/学分 `(2024)` | **25 级起涨至 150 元/学分** `(2025-01)` |
+| **南邮推免政策** | 各学院对重修认定宽严不一、全校名额约 666 人 `(2024–2025)` | **校发〔2025〕7号统一执行首考绩点制 + 本校六级 425+（特长路线四级 425+）；2026 届全校拟推荐增至 800 人（含波特兰 26 人）** `(2025–2026)` |
 | **南邮中外合办** | 波特兰学院在办 `(2024)` | **波特兰学院不续约，2025 新增欧洲塞浦路斯学院** `(2025-09)` |
 | **美国签证/10043** | 普遍认为南邮不在清单、美签宽松 `(2024-06)` | **UA PhD 背调卡 funding** `(2025-07)`；**TAMU PhD 拒 F1 预警、美签 Check 50 天** `(2026-12)` |
 | **加拿大签证/移民** | 硕士毕业直给 PR 通道尚存 `(2024初)` | **BC PNP 收紧+取消直给 PR** `(2024-04)`；**赴加安调比例显著升高** `(2026-12)` |

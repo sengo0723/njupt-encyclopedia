@@ -21,7 +21,7 @@ description: NJUPT Encyclopedia (南邮升学与求职知识库) — Nanjing Uni
 | 2025–2026 美加签证/10043/安调预警、各地区真实学费租房、换汇防冻卡 | [06_visa_budget_career.md](references/06_visa_budget_career.md) |
 | 留学圈黑话、院校昵称、重名缩写歧义、网申状态暗语（三锁/ABC/推研）与常见玩梗消歧 | [07_glossary_nicknames_and_slang.md](references/07_glossary_nicknames_and_slang.md) |
 | 各行业就业行情（互联网/AI/华为荣耀/通信芯片/网安/运营商/电源/海外找工）、面试技巧、薪资祛魅与争议判官裁决 | [08_career_industries_and_job_hunting.md](references/08_career_industries_and_job_hunting.md) |
-| 南邮保研（推免）官方规则（校发〔2025〕7号）、本硕博/研支团、国内考研与选导卡盲审红线、保研 vs 出国双线博弈 | [09_baoyan_and_path_tradeoffs.md](references/09_baoyan_and_path_tradeoffs.md) |
+| 南邮保研（推免）官方规则（校发〔2025〕7号）+ 实战经验（真实绩点线案例、加分口径、夏令营/预推免/九推、本硕博现实、挂科背刺、公示期风险）、国内考研与选导红线、保研 vs 考研/出国 | [09_baoyan_and_path_tradeoffs.md](references/09_baoyan_and_path_tradeoffs.md) |
 | 南邮转专业全攻略（2025 级转出零门槛/2026 转入卡 15% 新政、选专业与留守对比、各院笔机面真题、2026 线上课程替代、8 大隐形坑与 5 大分歧） | [10_major_transfer_guide.md](references/10_major_transfer_guide.md) |
 
 ---

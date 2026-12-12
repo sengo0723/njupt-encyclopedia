@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" alt="NJUPT Paoding Encyclopedia · 庖丁解邮" width="100%" />
+<img src="./assets/hero-banner.png" alt="NJUPT Paoding Encyclopedia · 庖丁解邮" width="100%" />
 
 # 🍊 NJUPT Paoding Encyclopedia · 庖丁解邮
 

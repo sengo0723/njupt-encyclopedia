@@ -1,28 +1,28 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" alt="NJUPT Encyclopedia · 属于南邮的永乐大典" width="100%" />
+<img src="./assets/hero-banner.svg" alt="NJUPT Paoding Encyclopedia · 庖丁解邮" width="100%" />
 
-# 📚 NJUPT Encyclopedia
+# 🍊 NJUPT Paoding Encyclopedia · 庖丁解邮
 
-**属于南邮的永乐大典 · Ask Agent Everything**
+**属于南邮人自己的永乐大典 · Ask Agent Everything**
 
 *面向南京邮电大学（NJUPT）同学的 **转专业 · 留学 · 保研考研 · 校内教务 · 求职** AI Agent Skill & 开源知识库*
 
-[![NJUPT Encyclopedia](https://img.shields.io/badge/NJUPT-Encyclopedia-005BAC?style=for-the-badge)](https://github.com/sengo0723/njupt-encyclopedia)
-[![Agent Skill](https://img.shields.io/badge/Ask_Agent_Everything-SKILL.md-B23A2B?style=for-the-badge)](./SKILL.md)
-[![Volumes](https://img.shields.io/badge/Knowledge-10_Volumes_·_8_Regions-D9A441?style=for-the-badge&labelColor=1D2D44)](./references/)
-[![GitHub Stars](https://img.shields.io/github/stars/sengo0723/njupt-encyclopedia?style=for-the-badge&color=F4B942&labelColor=1D2D44)](https://github.com/sengo0723/njupt-encyclopedia/stargazers)
-[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-1D2D44?style=for-the-badge)](./LICENSE)
+[![NJUPT Paoding Encyclopedia](https://img.shields.io/badge/NJUPT-Paoding_Encyclopedia-005BAC?style=for-the-badge)](https://github.com/sengo0723/njupt-encyclopedia)
+[![庖丁解邮](https://img.shields.io/badge/庖丁解邮-Ask_Agent_Everything-FF5A5F?style=for-the-badge)](./SKILL.md)
+[![Volumes](https://img.shields.io/badge/Knowledge-10_Volumes_·_8_Regions-FFC845?style=for-the-badge&labelColor=1A2744)](./references/)
+[![GitHub Stars](https://img.shields.io/github/stars/sengo0723/njupt-encyclopedia?style=for-the-badge&color=2EC4B6&labelColor=1A2744)](https://github.com/sengo0723/njupt-encyclopedia/stargazers)
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-1A2744?style=for-the-badge)](./LICENSE)
 
-[快速安装](#-ask-agent-everything一键装进你的-ai-agent) · [可以问什么](#-装好后可以这样直接问它) · [致谢与初衷](#-致谢与初衷) · [参与续修](#-参与续修contributing)
+[快速安装](#-ask-agent-everything一键装进你的-ai-agent) · [可以问什么](#装好后可以这样直接问它) · [致谢与初衷](#-致谢与初衷) · [参与续修](#-参与续修contributing)
 
 </div>
 
 ---
 
-## 📖 为什么叫「NJUPT Encyclopedia」？
+## 📖 为什么叫「庖丁解邮」？
 
-《永乐大典》把散落各处的典籍汇编成一部大书。这个项目想做的是同一件事：把一届又一届南邮同学在群聊、论坛和口口相传里留下的经验——选课重修、转专业、保研考研、留学申请、求职行情——汇编成一部**属于南邮的大典**，写给每一位站在本科或研究生分叉路口的**小柚子**。
+**「庖丁解邮」（NJUPT Paoding Encyclopedia）**是「庖丁」系列的校园新篇——把南邮四年里最让人头大的那些复杂命题（选课重修、转专业、保研考研、留学申请、求职行情）像解谜拆积木一样丝滑拆开，汇编成一部**属于南邮人自己的永乐大典**，送给每一位站在本科或研究生分叉路口的**小柚子**。
 
 **我们的核心理念很简单：Ask Agent Everything。**
 
@@ -108,7 +108,7 @@ git -C ~/.agents/skills/njupt-encyclopedia pull
 
 <div align="center">
 
-**Ask Agent Everything · 愿每一位南邮人，都能在大典里找到下一步的答案。📚**
+**庖丁解邮 · Ask Agent Everything — 愿每一位南邮人，都能在这部大典里丝滑找到下一步的答案。🍊**
 
 觉得有帮助的话，别忘了点一颗 ⭐ **Star** 收藏防走丢，也欢迎推荐给身边需要的南邮同学！
 

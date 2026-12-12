@@ -36,8 +36,8 @@ description: NJUPT Encyclopedia (南邮升学与求职知识库) — Nanjing Uni
 | 中介常见套路避雷、DIY 策略、文书去 AI 味、CUHK/PolyU 网申状态查询、HKU/港中深笔面试真题 | [05_agency_blacklist_and_diy.md](references/05_agency_blacklist_and_diy.md) |
 | 2025–2026 美加签证/10043/安调预警、各地区真实学费租房、换汇防冻卡 | [06_visa_budget_career.md](references/06_visa_budget_career.md) |
 | 留学圈黑话、院校昵称、重名缩写歧义、网申状态暗语（三锁/ABC/推研）与常见玩梗消歧 | [07_glossary_nicknames_and_slang.md](references/07_glossary_nicknames_and_slang.md) |
-| 各行业就业行情（互联网/AI/华为荣耀/通信芯片/网安/运营商/电源/海外找工）、**在职校友视角的 2025→2026 行情演变**、面试技巧、薪资祛魅与争议判官裁决 | [08_career_industries_and_job_hunting.md](references/08_career_industries_and_job_hunting.md) |
-| 南邮保研（推免）**各学院真实难度与软规则（管院/经院/现邮/物联/自动化/AI/集电/电通计/材料/光电/理学院/贝尔/波特兰/人口院）**、官方文件不写的隐性条约（给分/加分/转专业洗分/德育舆情/本硕博2年硕/九推捡漏）+ 校发〔2025〕7号底线规则 + 国内考研与选导红线 | [09_baoyan_and_path_tradeoffs.md](references/09_baoyan_and_path_tradeoffs.md) |
+| 各行业就业行情（互联网/AI/前端/后端开源/华为荣耀/通信芯片/网安厂商五大岗/运营商/电源/海外找工）、**本科 0 实习破局与大厂训练营矩阵（小米/字节/携程/米哈游）**、**江苏选调（名优 vs 普选）/考公/事业编/军队文职/烟草央企全攻略**、不写代码高薪出路与 985 读研反思 | [08_career_industries_and_job_hunting.md](references/08_career_industries_and_job_hunting.md) |
+| 南邮保研（推免）**各学院真实难度与软规则（管院/经院/现邮/物联/自动化/AI/集电/电通计/材料/光电/理学院/贝尔/波特兰/人口院）**、**卓工赛道低绩点翻盘/竞赛 ROI/本硕博 2026 分盘与仙林回归/东南中科大华师最新面经** + 校发〔2025〕7号底线 + **11408/816/士兵计划考研实战复盘与选导红线** | [09_baoyan_and_path_tradeoffs.md](references/09_baoyan_and_path_tradeoffs.md) |
 | 南邮转专业全攻略（2025 级转出零门槛/2026 转入卡 15% 新政、选专业与留守对比、各院笔机面真题、2026 线上课程替代、8 大隐形坑与 5 大分歧） | [10_major_transfer_guide.md](references/10_major_transfer_guide.md) |
 
 ---

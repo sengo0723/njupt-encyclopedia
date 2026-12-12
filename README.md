@@ -11,7 +11,7 @@
 [![NJUPT Encyclopedia](https://img.shields.io/badge/NJUPT-Encyclopedia-005BAC?style=for-the-badge)](https://github.com/sengo0723/njupt-encyclopedia)
 [![Agent Skill](https://img.shields.io/badge/Ask_Agent_Everything-SKILL.md-B23A2B?style=for-the-badge)](./SKILL.md)
 [![Volumes](https://img.shields.io/badge/Knowledge-10_Volumes_·_8_Regions-D9A441?style=for-the-badge&labelColor=1D2D44)](./references/)
-[![Data Window](https://img.shields.io/badge/Data_Window-2024--2026-2A9D8F?style=for-the-badge)](./SKILL.md)
+[![GitHub Stars](https://img.shields.io/github/stars/sengo0723/njupt-encyclopedia?style=for-the-badge&color=F4B942&labelColor=1D2D44)](https://github.com/sengo0723/njupt-encyclopedia/stargazers)
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-1D2D44?style=for-the-badge)](./LICENSE)
 
 [快速安装](#-ask-agent-everything一键装进你的-ai-agent) · [可以问什么](#-装好后可以这样直接问它) · [致谢与初衷](#-致谢与初衷) · [参与续修](#-参与续修contributing)
@@ -29,6 +29,7 @@
 与其自己一页页翻攻略、在不同帖子间拼凑过时信息，我们最推荐的用法是**直接把本项目装成 AI Agent Skill**——把你的年级、专业、绩点、预算和纠结直接告诉 Agent，让它替你检索十卷专题、结合最新官方规章原文，给出贴合你个人处境的回答。
 
 > 💡 如果你习惯直接浏览原文，全部 10 卷专题文档也都在 [`references/`](./references/) 目录中完全开源可读。  
+> ⭐ **如果觉得这部大典对你有帮助，欢迎顺手在右上角点一颗 Star 支持持续更新，也欢迎分享给身边的南邮同学，让更多小柚子少踩坑！**  
 > 🙌 **这部大典还远不完美。** 如果你发现哪里写错了、过时了、说得太绝对，或者某个话题还没覆盖到，非常欢迎直接 [提 Issue](https://github.com/sengo0723/njupt-encyclopedia/issues) 或 [提 PR](https://github.com/sengo0723/njupt-encyclopedia/pulls)，哪怕只是一句“这里不对”也很有帮助。
 
 ---
@@ -108,6 +109,8 @@ git -C ~/.agents/skills/njupt-encyclopedia pull
 <div align="center">
 
 **Ask Agent Everything · 愿每一位南邮人，都能在大典里找到下一步的答案。📚**
+
+觉得有帮助的话，别忘了点一颗 ⭐ **Star** 收藏防走丢，也欢迎推荐给身边需要的南邮同学！
 
 Released under [CC BY-NC-SA 4.0](./LICENSE)（署名 · 非商业性使用 · 相同方式共享）· Made for every NJUPTer 🍊
 

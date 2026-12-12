@@ -97,6 +97,8 @@ git -C ~/.agents/skills/njupt-encyclopedia pull
 - **🛠️ 纠错与改进**：发现内容错误、过时政策、表述过于绝对，或 skill 调用效果不理想（加载错章节、回答偏差等），都欢迎直接指出；
 - **🚫 投递守则**：请勿包含任何真实姓名、学号、联系方式或未经核实的机构广告。
 
+> 📝 **不会用 git 也能投稿**：打开 [**New Issue**](https://github.com/sengo0723/njupt-encyclopedia/issues/new/choose)，选「投递匿名案例」「纠错」「政策更新」或「Skill 回答效果反馈」表单填写即可。想自己动手改的同学，写法约定见 [**CONTRIBUTING.md**](./CONTRIBUTING.md)。
+
 ---
 
 ## 📡 时效与免责声明

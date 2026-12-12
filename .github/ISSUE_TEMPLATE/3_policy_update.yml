@@ -1,0 +1,43 @@
+name: 🏛️ 政策更新
+description: 南邮教务、推免、转专业、学籍等规定有新变化，或海外院校、签证政策变动
+title: "[政策] "
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: 领域
+      options:
+        - 南邮教务（成绩单、证明、重修、学分）
+        - 南邮推免 / 考研
+        - 南邮转专业
+        - 海外院校（学费、DDL、语言要求、项目停招）
+        - 签证 / 移民
+        - 招聘 / 校招政策
+        - 其他
+    validations:
+      required: true
+
+  - type: textarea
+    id: change
+    attributes:
+      label: 变化内容
+      description: 以前是什么口径，现在变成了什么。
+      placeholder: |
+        以前：……
+        现在：……
+    validations:
+      required: true
+
+  - type: input
+    id: effective
+    attributes:
+      label: 生效时间 / 适用届次
+      placeholder: "如 2027 年起、2026 级起、27fall 起"
+
+  - type: textarea
+    id: source
+    attributes:
+      label: 来源
+      description: 官方链接或文号最好；只有群内消息也欢迎，请注明是传闻，维护者会标“待核实”。
+    validations:
+      required: true

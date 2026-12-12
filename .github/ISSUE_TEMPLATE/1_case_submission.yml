@@ -1,0 +1,95 @@
+name: ✈️ 投递匿名案例
+description: 留学录取/拒信、保研、转专业、求职实习的亲历或转述案例，维护者会整理进对应专题卷
+title: "[案例] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢你把经验留给下一届！不会用 git 也没关系，填完这张表就行，格式和放在哪一卷由维护者整理。
+
+        **隐私提醒**：Issue 是公开的，会显示你的 GitHub 账号。如果介意被认出，可以用小号提交，或把均分写成区间、把太独特的经历写得笼统一些。
+
+  - type: dropdown
+    id: case_type
+    attributes:
+      label: 案例类型
+      options:
+        - 留学申请（录取 / 拒信 / 面试）
+        - 保研（推免 / 夏令营 / 预推免）
+        - 转专业
+        - 求职 / 实习
+        - 其他
+    validations:
+      required: true
+
+  - type: dropdown
+    id: source
+    attributes:
+      label: 来源
+      description: 本人或亲近同学亲历的算一手；群聊、帖子里看到的算转述。
+      options:
+        - 一手（本人亲历）
+        - 转述（群聊 / 帖子 / 听说）
+    validations:
+      required: true
+
+  - type: input
+    id: season
+    attributes:
+      label: 申请季 / 年份
+      placeholder: "如 26fall、2026 届推免、2026 年转专业、27 届秋招"
+    validations:
+      required: true
+
+  - type: input
+    id: major
+    attributes:
+      label: 学院 / 专业
+      placeholder: "如 计软院、通院通信工程、贝尔英才学院"
+
+  - type: input
+    id: gpa
+    attributes:
+      label: 均分 / GPA / 排名
+      description: 可以写区间；不想说写“未披露”。注明是加权还是算术更好。
+      placeholder: "如 均分 86–87、GPA 3.8、专业前 10%"
+
+  - type: input
+    id: tests
+    attributes:
+      label: 语言 / 标化
+      placeholder: "如 IELTS 7(6)、T 101、GRE 320；转专业和保研可不填"
+
+  - type: textarea
+    id: background
+    attributes:
+      label: 软背景
+      description: 科研、实习、竞赛、论文等，写个大概即可。
+      placeholder: "如 2 段实习（一段大厂）、美赛 M 奖、无论文"
+
+  - type: textarea
+    id: result
+    attributes:
+      label: 结果
+      description: 录了哪些、拒了哪些、还在等哪些。**请尽量写上出结果的年月**，这是判断时效的关键。
+      placeholder: |
+        录：学校 + 项目（出结果年月）
+        拒：学校 + 项目（出结果年月）
+        在等：学校 + 项目
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: 补充（可选）
+      description: 想提醒学弟学妹的：面试题、时间线、留位费、踩过的坑、最后去了哪里……
+      placeholder: "如 有没有面试、问了什么；几月出结果；留位费多少；最后去了哪里"
+
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 投递守则
+      options:
+        - label: 内容不含真实姓名、学号、联系方式，也没有机构广告
+          required: true

@@ -14,7 +14,7 @@
 [![GitHub Stars](https://img.shields.io/github/stars/sengo0723/njupt-encyclopedia?style=for-the-badge&color=2EC4B6&labelColor=1A2744)](https://github.com/sengo0723/njupt-encyclopedia/stargazers)
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-1A2744?style=for-the-badge)](./LICENSE)
 
-[快速安装](#-ask-agent-everything一键装进你的-ai-agent) · [可以问什么](#装好后可以这样直接问它) · [致谢与初衷](#-致谢与初衷) · [参与续修](#-参与续修contributing)
+[快速安装](#-ask-agent-everything一键装进你的-ai-agent) · [可以问什么](#装好后可以这样直接问它) · [致谢与初衷](#-致谢与初衷) · [参与续修](#-参与续修contributing) · [贡献者](#-贡献者)
 
 </div>
 
@@ -98,6 +98,18 @@ git -C ~/.agents/skills/njupt-encyclopedia pull
 - **🚫 投递守则**：请勿包含任何真实姓名、学号、联系方式或未经核实的机构广告。
 
 > 📝 **不会用 git 也能投稿**：打开 [**New Issue**](https://github.com/sengo0723/njupt-encyclopedia/issues/new/choose)，选「投递匿名案例」「纠错」「政策更新」或「Skill 回答效果反馈」表单填写即可。想自己动手改的同学，写法约定见 [**CONTRIBUTING.md**](./CONTRIBUTING.md)。
+
+---
+
+## 🌟 贡献者
+
+感谢每一位参与续修的南邮人！
+
+<a href="https://github.com/sengo0723/njupt-encyclopedia/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=sengo0723/njupt-encyclopedia" alt="贡献者头像" />
+</a>
+
+<sub>头像按仓库提交记录自动生成。通过 Issue 投稿、纠错的同学不会出现在这里，但你们同样是这部大典的作者，谢谢你们。</sub>
 
 ---
 

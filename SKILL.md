@@ -37,7 +37,8 @@ description: NJUPT Encyclopedia (南邮升学与求职知识库) — Nanjing Uni
 | 2025–2026 美加签证/10043/安调预警、各地区真实学费租房、换汇防冻卡 | [06_visa_budget_career.md](references/06_visa_budget_career.md) |
 | 留学圈黑话、院校昵称、重名缩写歧义、网申状态暗语（三锁/ABC/推研）与常见玩梗消歧 | [07_glossary_nicknames_and_slang.md](references/07_glossary_nicknames_and_slang.md) |
 | 各行业就业行情（互联网/AI/前端/后端开源/华为荣耀/通信芯片/网安厂商五大岗/运营商/电源/海外找工）、**本科 0 实习破局与大厂训练营矩阵（小米/字节/携程/米哈游）**、**江苏选调（名优 vs 普选）/考公/事业编/军队文职/烟草央企全攻略**、不写代码高薪出路与 985 读研反思 | [08_career_industries_and_job_hunting.md](references/08_career_industries_and_job_hunting.md) |
-| 南邮保研（推免）**各学院真实难度与软规则（管院/经院/现邮/物联/自动化/AI/集电/电通计/材料/光电/理学院/贝尔/波特兰/人口院）**、**卓工赛道低绩点翻盘/竞赛 ROI/本硕博 2026 分盘与仙林回归/东南中科大华师最新面经** + 校发〔2025〕7号底线 + **11408/816/士兵计划考研实战复盘与选导红线** | [09_baoyan_and_path_tradeoffs.md](references/09_baoyan_and_path_tradeoffs.md) |
+| 南邮保研（推免）**各学院真实难度与软规则（管院/经院/现邮/物联/自动化/AI/集电/电通计/材料/光电/理学院/贝尔/波特兰/人口院）**、**卓工赛道低绩点翻盘/竞赛 ROI/本硕博 2026 分盘与仙林回归/东南中科大华师最新面经** + 校发〔2025〕7号底线 + **保研案例库（排名/绩点/竞赛→去向）、大一至大三逐学期时间线、推免系统两年节点、材料清单、东南/中科大/华师/南航/北邮面试真题、套磁与 offer 决策** | [09_baoyan_and_path_tradeoffs.md](references/09_baoyan_and_path_tradeoffs.md) |
+| 国内考研：**408 改革、2026 届上岸实录（11408/22408/816/士兵计划）、外校横评与择校、本校考研真相与调剂陷阱、读研选导与“偷跑实习卡盲审”红线** | [12_kaoyan_and_grad_school.md](references/12_kaoyan_and_grad_school.md) |
 | 南邮转专业全攻略（2025 级转出零门槛/2026 转入卡 15% 新政、选专业与留守对比、各院笔机面真题、2026 线上课程替代、8 大隐形坑与 5 大分歧） | [10_major_transfer_guide.md](references/10_major_transfer_guide.md) |
 | **南邮选课、公共课/专业课考试与备考攻略、水课推荐/伪水课避雷、任课教师教学/考勤/给分风格速查（脱敏版）** | [11_courses_exams_and_teachers.md](references/11_courses_exams_and_teachers.md) |
 

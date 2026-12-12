@@ -1,0 +1,59 @@
+name: 🛠️ 纠错 / 内容过时
+description: 某条内容写错了、过时了，或说得太绝对
+title: "[纠错] "
+body:
+  - type: dropdown
+    id: volume
+    attributes:
+      label: 在哪一卷
+      options:
+        - SKILL.md（路由、红线、时效规则）
+        - 01 校内教务、GPA、重修、WES
+        - 02 留学申请案例库
+        - 03 各地区 Bar 与 List
+        - 04 标化考试与软背景
+        - 05 中介避坑与 DIY
+        - 06 签证、预算
+        - 07 黑话与院校昵称
+        - 08 就业行情与求职
+        - 09 保研与升学路线
+        - 10 转专业
+        - README
+        - 不确定
+    validations:
+      required: true
+
+  - type: textarea
+    id: original
+    attributes:
+      label: 原文
+      description: 直接复制有问题的那句话或那一行，方便定位。
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: 哪里不对，应该怎么写
+      placeholder: "写清楚现在的正确说法，以及它从什么时候开始变的"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: evidence_type
+    attributes:
+      label: 依据类型
+      options:
+        - 官方文件 / 官网公告
+        - 本人亲历
+        - 多位同学反馈
+        - 转述 / 听说
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 依据详情
+      description: 官方文件请贴链接或文号；亲历请写大概年月。
+      placeholder: "如 https://jwc.njupt.edu.cn/...，或 2026-09 本人去教务处问过"

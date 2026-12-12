@@ -36,10 +36,10 @@ description: NJUPT Encyclopedia (南邮升学与求职知识库) — Nanjing Uni
 | 中介行业底细与避坑、DIY 与公开案例库查落点、文书去 AI 味、港校锁系统催办、副卡支付排查与 HKU/港中深笔面试真题 | [05_agency_blacklist_and_diy.md](references/05_agency_blacklist_and_diy.md) |
 | 2025–2026 美加签证/10043/旧 F1+新 I-20/留服境内网课/港澳台签注、美加澳税后实习薪资与租房汇款防冻卡 | [06_visa_budget_career.md](references/06_visa_budget_career.md) |
 | 留学与升学黑话、高危重名缩写消歧（如`双 E`/`UW`/`PSU`）、院校昵称、状态暗语与反串梗防误读词典 | [07_glossary_nicknames_and_slang.md](references/07_glossary_nicknames_and_slang.md) |
-| 各行业就业行情（互联网/AI/前端/后端开源/华为荣耀/通信芯片/网安厂商五大岗/运营商/电源/海外找工）、**本科 0 实习破局与大厂训练营矩阵（小米/字节/携程/米哈游）**、**江苏选调（名优 vs 普选）/考公/事业编/军队文职/烟草央企全攻略**、不写代码高薪出路与 985 读研反思 | [08_career_industries_and_job_hunting.md](references/08_career_industries_and_job_hunting.md) |
+| 各行业就业行情与真实案例（互联网/淘天/AI/前端/后端开源/华为荣耀高通/中芯北方华创寒武纪/博世电源中电科/四方继保 vs 电投/网安厂商五大岗/运营商社保与地市对比/海外找工）、**本科 0 实习破局与大厂训练营矩阵（小米/字节/携程/米哈游）**、**江苏选调（名优 vs 普选）/行测申论实操/考公/事业编/军队文职/基层项目/烟草央企全攻略**、不写代码高薪出路与 985 读研反思 | [08_career_industries_and_job_hunting.md](references/08_career_industries_and_job_hunting.md) |
 | 南邮保研（推免）**各学院真实难度与软规则（管院/经院/现邮/物联/自动化/AI/集电/电通计/材料/光电/理学院/贝尔/波特兰/人口院）**、**卓工赛道低绩点翻盘/竞赛 ROI/本硕博 2026 分盘与仙林回归/东南中科大华师最新面经** + 校发〔2025〕7号底线 + **保研案例库（排名/绩点/竞赛→去向）、大一至大三逐学期时间线、推免系统两年节点、材料清单、东南/中科大/华师/南航/北邮面试真题、套磁与 offer 决策** | [09_baoyan_and_path_tradeoffs.md](references/09_baoyan_and_path_tradeoffs.md) |
 | 国内考研：**408 改革、2026 届上岸实录（11408/22408/816/士兵计划）、外校横评与择校、本校考研真相与调剂陷阱、读研选导与“偷跑实习卡盲审”红线** | [12_kaoyan_and_grad_school.md](references/12_kaoyan_and_grad_school.md) |
-| 南邮转专业全攻略（2025 级转出零门槛/2026 转入卡 15% 新政、选专业与留守对比、各院笔机面真题、2026 线上课程替代、8 大隐形坑与 5 大分歧） | [10_major_transfer_guide.md](references/10_major_transfer_guide.md) |
+| 南邮转专业全攻略（2025 级转出零门槛/2026 转入卡 15% 新政、选专业与留守对比、各院笔机面一手真题与压力面、**14 门免盖章完整代码与 2026 线上课程替代、换宿/党团/数学实验急救**、**2023–2026 届真实案例库 DP 表**、9 大隐形坑与 5 大分歧） | [10_major_transfer_guide.md](references/10_major_transfer_guide.md) |
 | **南邮选课、公共课/专业课考试与备考攻略、水课推荐/伪水课避雷、任课教师教学/考勤/给分风格速查（脱敏版）** | [11_courses_exams_and_teachers.md](references/11_courses_exams_and_teachers.md) |
 
 ---

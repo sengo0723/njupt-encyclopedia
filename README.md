@@ -10,11 +10,11 @@
 
 [![NJUPT Paoding Encyclopedia](https://img.shields.io/badge/NJUPT-Paoding_Encyclopedia-005BAC?style=for-the-badge)](https://github.com/sengo0723/njupt-encyclopedia)
 [![庖丁解邮](https://img.shields.io/badge/庖丁解邮-Ask_Agent_Everything-FF5A5F?style=for-the-badge)](./SKILL.md)
-[![Volumes](https://img.shields.io/badge/Knowledge-12_Volumes_·_8_Regions-FFC845?style=for-the-badge&labelColor=1A2744)](./references/)
+[![Volumes](https://img.shields.io/badge/Knowledge-14_Volumes_·_8_Regions-FFC845?style=for-the-badge&labelColor=1A2744)](./references/)
 [![GitHub Stars](https://img.shields.io/github/stars/sengo0723/njupt-encyclopedia?style=for-the-badge&color=2EC4B6&labelColor=1A2744)](https://github.com/sengo0723/njupt-encyclopedia/stargazers)
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-1A2744?style=for-the-badge)](./LICENSE)
 
-[快速安装](#-ask-agent-everything一键装进你的-ai-agent) · [可以问什么](#装好后可以这样直接问它) · [致谢与初衷](#-致谢与初衷) · [参与续修](#-参与续修contributing) · [贡献者](#-贡献者)
+[大典里有什么](#-大典里有什么) · [快速安装](#-ask-agent-everything一键装进你的-ai-agent) · [可以问什么](#装好后可以这样直接问它) · [致谢与初衷](#-致谢与初衷) · [参与续修](#-参与续修contributing) · [贡献者](#-贡献者)
 
 </div>
 
@@ -26,11 +26,33 @@
 
 **我们的核心理念很简单：Ask Agent Everything。**
 
-与其自己一页页翻攻略、在不同帖子间拼凑过时信息，我们最推荐的用法是**直接把本项目装成 AI Agent Skill**——把你的年级、专业、绩点、预算和纠结直接告诉 Agent，让它替你检索十一卷专题、结合最新官方规章原文，给出贴合你个人处境的回答。
+与其自己一页页翻攻略、在不同帖子间拼凑过时信息，我们最推荐的用法是**直接把本项目装成 AI Agent Skill**——把你的年级、专业、绩点、预算和纠结直接告诉 Agent，让它替你检索十四卷专题、结合最新官方规章原文，给出贴合你个人处境的回答。
 
-> 💡 如果你习惯直接浏览原文，全部 12 卷专题文档也都在 [`references/`](./references/) 目录中完全开源可读。  
+> 💡 如果你习惯直接浏览原文，全部 14 卷专题文档也都在 [`references/`](./references/) 目录中完全开源可读。  
 > ⭐ **如果觉得这部大典对你有帮助，欢迎顺手在右上角点一颗 Star 支持持续更新，也欢迎分享给身边的南邮同学，让更多小柚子少踩坑！**  
 > 🙌 **这部大典还远不完美。** 如果你发现哪里写错了、过时了、说得太绝对，或者某个话题还没覆盖到，非常欢迎直接 [提 Issue](https://github.com/sengo0723/njupt-encyclopedia/issues) 或 [提 PR](https://github.com/sengo0723/njupt-encyclopedia/pulls)，哪怕只是一句“这里不对”也很有帮助。
+
+---
+
+## 📚 大典里有什么
+
+目前共 **14 卷专题**，按你所处的阶段大致分成五块：
+
+| 板块 | 收录内容 | 对应卷 |
+|---|---|---|
+| 🏛️ **校内生存** | 选课与各科考试备考、任课老师教学与给分风格（脱敏）、水课与伪水课、重修刷分、成绩单与均分证明、毕设、数模 / 电赛 / 大创、本科进组、宿舍与生活细则、课程资料索引 | 01 · 11 |
+| 🔄 **转专业** | 2025–2026 新政与旧规对照、各学院真实画像与留守 / 转出对比、笔试机试面试真题、录取后课程替代与换宿、历届案例库、隐形坑 | 10 |
+| 🎓 **保研 · 考研** | 各学院保研难度与软规则、本硕博与卓工赛道、保研案例库与逐学期时间线、夏令营 / 预推免面经；408 改革、上岸实录、外校择校、本校考情与调剂、读研选导 | 09 · 12 · 14 |
+| ✈️ **留学** | 南邮历年匿名录取案例、各地区院校对南邮的真实 Bar 与校友两年共识、标化与软背景规划、中介避坑与 DIY、签证与预算、留学黑话词典 | 02 – 07 |
+| 💼 **求职** | 互联网 / AI、华为等 ICT 与终端、纯硬件与嵌入式、芯片 IC、运营商与国央企、考公选调、海外找工、本科 0 实习破局，以及全国跨行业行情参照 | 08 · 13 |
+
+### 它能帮你做什么
+
+- **对号入座**：告诉它你的年级、学院、绩点 / 排名和目标，它会对照背景相近的学长学姐案例，说清你大概处在什么位置、还差什么。
+- **排时间线**：转专业报名、本硕博选拔、推免系统节点、留学申请季、实习与秋招春招——按你的年级倒推现在该做什么。
+- **做取舍**：保研、考研、出国还是直接就业，转不转专业，选什么导师和方向，华为、运营商还是考公——把正反两方的真实意见都摆出来，帮你想清楚，而不是替你拍板。
+- **提前避坑**：官方文件不会写的隐性规则、不放实习的课题组、中介与机构套路、签证和申请的死线。
+- **核对规则**：涉及政策条文时先查最新官方原文，再补上执行层面的学长经验，并标明每条信息是哪一年的。
 
 ---
 
